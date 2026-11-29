@@ -1,137 +1,145 @@
-# Research Mentor
+# 科研导师 Research Mentor
 
-A research assistant skill for study planning, evidence review, manuscript revision, and reproducible scientific figures.
+**面向工程与应用科学的 AI 辅助科研工作流。**
 
-[中文说明](README.zh-CN.md)
+支持研究设计、证据核查、仿真与论文复现过程记录，以及科研图表和论文修改。
 
-> Preview release: compatibility and case-study evidence are under review.
+本仓库是 **Public Preview（公开预览版）**，包含部分工作流、脚本和案例。它是一项 agent skill，本身不是独立求解器。核心指令和大部分参考资料为中文；英文任务表现尚未系统评估。
 
-## See the research workflow in action
+[快速开始](#快速开始) · [重点案例](#重点案例aeroshock) · [产物示例](#产物示例) · [公开预览版](#公开预览版与完整工作流) · [浏览案例](#浏览案例展厅) · [B 站视频](https://space.bilibili.com/3707045870045338/upload/video) · [English](README.en.md)
 
-Research Mentor supports an AI-assisted workflow from **research questions and evidence review → study design → modeling and computation → verification → figures and manuscript revision**. Advanced simulations use external solvers and visualization tools; the skill itself is not a solver. Researchers remain responsible for checking results.
+▶ **[观看我们的 B 站科研演示视频](https://space.bilibili.com/3707045870045338/upload/video)** — 点击进入视频主页，查看科研助手演示和研究流程讲解。
 
-### Simulation demonstrations
+## 快速开始
 
-The animations below come from project-supplied AeroShock videos. They show two views of a compressible-flow simulation, rather than independent benchmarks of the skill.
+1. 阅读 [skill 指令](research-mentor/SKILL.md)与脚本，下载本仓库或[公开预览版 ZIP](research-mentor-skill-preview.zip)。
+2. 将完整的 `research-mentor` 文件夹复制到客户端的 skills 目录，保留 `SKILL.md`、`references/` 和 `scripts/`。项目级位置可参考 Codex 的 `.agents/skills/` 和 Claude Code 的 `.claude/skills/`；开启新会话，并查看 [Codex 安装参考](https://developers.openai.com/api/reference/cli)及 [Claude Code 文档](https://code.claude.com/docs/en/skills)。这些路径是使用指引，不代表所有客户端或工作流均已测试。
+3. 提供真实研究方案，尝试下面的提示词：
 
-| Mach 5.93: pressure, density and temperature | Wake: pressure, temperature and velocity |
+   ```text
+   使用科研导师审查以下研究方案：[粘贴研究问题、拟用方法、已有证据和约束]。列出关键假设、可行性风险、证据缺口和三个下一步验证事项；区分已确认事实与待核查事项，不要编造来源或结果。
+   ```
+
+   预期得到研究设计诊断、证据缺口与后续核查清单。提示词不是已记录的性能评测；输出受模型、资料、可用工具和研究者审查影响。已有过程材料可先看 [AeroShock 案例](#重点案例aeroshock)。
+
+## B 站视频演示
+
+[![B 站视频主页截图，展示三条科研演示视频封面](showcase/media/bilibili-video-showcase.png)](https://space.bilibili.com/3707045870045338/upload/video)
+
+点击上方视频封面，进入 **「泽霖同学-ai」B 站主页**选择播放。截图中的视频包括材料信息学科研作业、研究生科研进阶课，以及 AI 科研助手的论文、投稿和绘图演示。
+
+## 重点案例：AeroShock
+
+![Mach 5.93 压力、密度和温度场动态预览](showcase/media/aeroshock-fields.gif)
+
+- **研究任务：** 研究名义几何下的 Mach 5.93 流场，并将选定流场和压力结果与 NASA-TM-84489 图版对照。
+- **项目工作流：** 项目报告记录了三维数值计算、场数据读回和图版对照。现有材料没有区分哪些步骤由科研导师或人工完成，因此不能据此归因具体 Skill 功劳。OpenFOAM 负责数值求解；原视频标注使用 ParaView 提取与展示场数据。Skill 本身不求解流场。
+- **可查看产物：** [项目报告](showcase/aerospace/report.pdf)包含对照图、数值检查和状态表；可观看[原始流场视频](showcase/media/aeroshock-fields.mp4)。报告提及归档的运行文件和日志，但本仓库未单独提供这些文件。
+- **验证状态：** 报告记载了三档网格、半 CFL 续算及对 NASA 图版读点的条件性对照；参考压力、测点归属与逐点实验数据仍待核实，NASA 定量验证为 **REVIEW_REQUIRED（需复核）**，渐近收敛和独立实验仍待完成。
+
+报告将 Mach 5.93 算例与独立的 Mach 4 返回舱算例区分开；仿真运行或图像相似不能单独证明物理验证。展厅另有[尾流视频](showcase/media/aeroshock-wake.mp4)和[动图预览](showcase/media/aeroshock-wake.gif)。
+
+## 产物示例
+
+### 一次有证据边界的修改
+
+**示意示例**：依据 AeroShock 报告的证据与局限编写，不是取自真实稿件的修改记录，也不是已记录的 Skill 输出。
+
+| 修改前：证据不足的推断 | 修改后：与证据一致的表述 |
 | --- | --- |
-| ![Animated pressure, density and temperature fields around a body](showcase/media/aeroshock-fields.gif) | ![Animated wake visualization showing pressure and velocity](showcase/media/aeroshock-wake.gif) |
-| [Watch the original MP4](showcase/media/aeroshock-fields.mp4) | [Watch the original MP4](showcase/media/aeroshock-wake.mp4) |
+| “仿真与 NASA 图版一致，证明模型已得到验证。” | “仿真在推算参考压力条件下与 NASA 图版读点进行了对照。定量一致性仍需复核；测点归属、参考压力、逐点实验数据、收敛性和独立验证仍需检查。” |
 
-The source video identifies OpenFOAM and ParaView. These are numerical visualizations; a successful run or visual agreement does not establish experimental validation or mesh convergence. The project reports indicate that some convergence and independent validation work remains, and the quantitative NASA comparison requires review. See the [aerospace report](showcase/aerospace/report.pdf) for scope and limitations.
+**查看实际材料：** [AeroShock 报告](showcase/aerospace/report.pdf)包含流场图、条件对照、已报告的检查和待验证事项；[控制工程材料包](showcase/control/reference-guided-package.zip)包含参考图引导重建及审计材料。这些是项目提供的材料，并非对 Skill 的独立评测。
 
-### More examples
+## 公开预览版与完整工作流
 
-| Multiphysics modeling | Urban green-space cooling |
+| 范围 | 可以查看的内容 |
 | --- | --- |
-| [![Project poster illustrating multiphysics workflows](showcase/media/multiphysics-poster.png)](showcase/media/multiphysics-poster.png) | [![Project poster illustrating an urban cooling study](showcase/media/urban-cooling-poster.png)](showcase/media/urban-cooling-poster.png) |
-| Project-supplied overview of fluid flow, heat transfer, structural stress and combustion. | Project-supplied overview based on preprocessed published data; see the [remote-sensing report](showcase/remote-sensing/report.pdf). |
+| 本仓库已提供 | [可安装 Skill](research-mentor/)、参考资料和脚本，涵盖研究设计预检、证据审查、论文修改和可复现图件规划；部分脚本或工作流需要 Python、绘图库或其他软件。 |
+| 案例材料已展示 | [AeroShock 报告和视频](#重点案例aeroshock)记录仿真工作流；[跨学科展厅](showcase/)提供项目报告、部分复现和演示材料。这些材料本身不能证明具体步骤由 Skill 完成。 |
+| 完整工作流 | 独立完整版的能力范围及新增能力的成果证据**待维护者确认**；本表暂不宣称未经确认的完整版能力。 |
 
-These posters combine illustrations and project-reported results; they are presentation materials, not independent validation. Explore the [full cross-disciplinary showcase](showcase/) for all available fields, reports, and licensing notes.
+地质学路线引用的独立 Skill 不在本仓库中；图件脚手架命令以 Skill 目录为相对路径。研究者需核查来源、计算、授权与结论，合成数据应明确标注。结果受模型、输入、可用工具和人工审查影响。
 
-| Aerospace simulation | Fluid mechanics: drop rebound |
+## 浏览案例展厅
+
+**证据类型：**“过程记录”链接已有视频或工作流报告；“部分复现”指有范围限制的对照或复跑；“展示案例”指项目提供的示意、图件或条件模型。它们均不代表独立验证。目前没有将案例标为“可独立运行示例”，因为所需输入和独立运行说明尚未确认。
+
+[观看 AeroShock 尾流视频](showcase/media/aeroshock-wake.mp4) · [动图预览](showcase/media/aeroshock-wake.gif) · [完整案例索引](showcase/)
+
+### 案例封面
+
+以下海报属于**展示案例**，包含示意图和项目报告结果；具体方法、证据和局限请查看所链接的报告。
+
+
+| 多物理场建模 | 城市绿地降温研究 |
 | --- | --- |
-| [![Aerospace simulation poster](showcase/media/aerospace-poster.png)](showcase/aerospace/report.pdf) | [![Drop rebound poster](showcase/media/droplet-poster.png)](showcase/fluid-mechanics/report.pdf) |
-| [Aerospace report](showcase/aerospace/report.pdf) | [Fluid mechanics report](showcase/fluid-mechanics/report.pdf) |
+| [![多物理场项目展示海报](showcase/media/multiphysics-poster.png)](showcase/media/multiphysics-poster.png) | [![城市绿地降温研究展示海报](showcase/media/urban-cooling-poster.png)](showcase/media/urban-cooling-poster.png) |
+| 项目提供的流体、传热、结构应力与燃烧工作流概览。 | 基于论文预处理数据的项目展示，详见[遥感环境报告](showcase/remote-sensing/report.pdf)。 |
 
-| Finance: experimental asset markets | Biomedical engineering: glycoproteomics |
+海报包含示意图和项目报告的结果，属于展示素材，不能替代独立验证。更多学科、报告及许可说明见[完整跨学科案例](showcase/)。
+
+| 航空航天仿真 | 流体力学：液滴回弹 |
 | --- | --- |
-| [![Finance reproduction poster](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![Biomedical engineering poster](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
-| [Finance report](showcase/finance/report.pdf) | [Biomedical engineering report](showcase/biomedical-engineering/report.pdf) |
+| [![航空航天仿真海报](showcase/media/aerospace-poster.png)](showcase/aerospace/report.pdf) | [![液滴回弹案例海报](showcase/media/droplet-poster.png)](showcase/fluid-mechanics/report.pdf) |
+| [查看航空航天报告](showcase/aerospace/report.pdf) | [查看流体力学报告](showcase/fluid-mechanics/report.pdf) |
 
-### More engineering and AI covers
-
-| Neuromorphic computing | Integrated circuits and EDA |
+| 金融学：实验资产市场 | 生物医学工程：糖蛋白质组学 |
 | --- | --- |
-| [![Neuromorphic computing case-study cover](showcase/media/neuromorphic-poster.png)](showcase/electronics/report.pdf) | [![Integrated circuits and EDA case-study cover](showcase/media/integrated-circuits-poster.png)](showcase/integrated-circuits/report.pdf) |
-| Author-data redraws, circuit reruns and conditional models; [read the report](showcase/electronics/report.pdf). | Circuit redraw and conditional simulations; parameters and results differ from the paper. [Read the report](showcase/integrated-circuits/report.pdf). |
+| [![金融论文复现海报](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![生物医学工程案例海报](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
+| [查看金融学报告](showcase/finance/report.pdf) | [查看生物医学工程报告](showcase/biomedical-engineering/report.pdf) |
 
-| Computer science: SparseTSF forecasting | Control engineering: distributed predictive control |
+### 更多工科与人工智能封面
+
+| 脑启发计算 | 集成电路与 EDA |
 | --- | --- |
-| [![SparseTSF time-series forecasting case-study cover](showcase/media/sparsetsf-poster.png)](showcase/computer-science/report.pdf) | [![Distributed predictive control case-study cover](showcase/media/control-poster.png)](showcase/control/reference-guided-package.zip) |
-| Project-supplied overview; [read the report](showcase/computer-science/report.pdf) for methods and scope. | Reference-guided conditional model; original dynamics and some parameters were unavailable. [View the case package](showcase/control/reference-guided-package.zip). |
+| [![脑启发计算案例封面](showcase/media/neuromorphic-poster.png)](showcase/electronics/report.pdf) | [![集成电路与 EDA 案例封面](showcase/media/integrated-circuits-poster.png)](showcase/integrated-circuits/report.pdf) |
+| 作者数据重绘、电路复跑与条件模型；[查看报告](showcase/electronics/report.pdf)。 | 电路重绘与条件仿真；参数和结果与原文存在差异。[查看报告](showcase/integrated-circuits/report.pdf)。 |
 
-### Neuroscience and cognitive science
+| 计算机：SparseTSF 时间序列预测 | 控制工程：分布式模型预测控制 |
+| --- | --- |
+| [![SparseTSF 时间序列预测案例封面](showcase/media/sparsetsf-poster.png)](showcase/computer-science/report.pdf) | [![分布式模型预测控制案例封面](showcase/media/control-poster.png)](showcase/control/reference-guided-package.zip) |
+| 项目提供的案例概览，具体方法和范围见[报告](showcase/computer-science/report.pdf)。 | 参考图引导的条件模型，原始动力学及部分参数尚未取得。[查看案例材料](showcase/control/reference-guided-package.zip)。 |
+
+### 神经科学与认知科学案例封面
 
 <table>
-<tr><th width="50%">Neuroscience: single-cell analysis</th><th width="50%">Cognitive science: art and perception</th></tr>
-<tr><td width="50%"><a href="showcase/media/neuroscience-poster.png"><img src="showcase/media/neuroscience-poster.png" width="400" alt="Neuroscience case-study cover"></a></td><td width="50%"><a href="showcase/media/cognitive-science-poster.png"><img src="showcase/media/cognitive-science-poster.png" width="400" alt="Cognitive science case-study cover"></a></td></tr>
-<tr><td>Project-supplied source-data redraw and exploratory partial cohort reanalysis; see the poster for scope.</td><td>Project-supplied behavioral and EEG/ERP paper examples; see the poster for scope.</td></tr>
+<tr><th width="50%">神经科学：单细胞分析</th><th width="50%">认知科学：艺术与感知</th></tr>
+<tr><td width="50%" valign="top"><a href="showcase/media/neuroscience-poster.png"><img src="showcase/media/neuroscience-poster.png" width="600" alt="神经科学案例封面"></a></td><td width="50%" valign="top"><a href="showcase/media/cognitive-science-poster.png"><img src="showcase/media/cognitive-science-poster.png" width="600" alt="认知科学案例封面"></a></td></tr>
+<tr><td>项目提供的源数据重绘与部分队列探索性重算展示，复现范围见海报。</td><td>项目提供的行为与 EEG/ERP 论文案例展示，复现范围见海报。</td></tr>
 </table>
 
-These covers are project-supplied presentation materials, not independent benchmarks; the underlying case reports and code for these two posters are not included in this repository. Third-party content retains its own terms; see the [material notes](showcase/#material-and-licensing-notes--素材与许可).
+这两张封面属于项目展示素材，不能作为独立性能评测；相应案例的完整报告和代码目前尚未放入仓库。第三方内容仍适用各自条款，见[素材说明](showcase/#material-and-licensing-notes--素材与许可)。
 
-### All fields and examples
+### 全部学科与案例
 
-| Field | Example and material |
-| --- | --- |
-| Surveying | Point-cloud registration: [comparison package](showcase/surveying/comparison-package.zip) |
-| Mechanical engineering | Bearing-fault diagnosis: [report](showcase/mechanical/report.pdf) |
-| Integrated circuits | Circuit redraw and conditional simulation: [report](showcase/integrated-circuits/report.pdf) |
-| Communications | UAV communication trajectories: [report](showcase/communications/report.pdf) |
-| Control engineering | Reference-guided figure reconstruction: [package](showcase/control/reference-guided-package.zip) |
-| Biomedical engineering | Glycoproteomics calculations: [report](showcase/biomedical-engineering/report.pdf) |
-| Computer science | Time-series forecasting: [report](showcase/computer-science/report.pdf) |
-| Electrical engineering | Microgrid harmonic-power simulation: [report](showcase/electrical-engineering/report.pdf) |
-| Electronics | Neuromorphic circuits: [report](showcase/electronics/report.pdf) |
-| Finance | Experimental asset markets: [report](showcase/finance/report.pdf) |
-| Clinical research | Published-data mortality analysis: [report](showcase/clinical-medicine/report.pdf) |
-| Remote sensing and environment | Urban cooling: [report](showcase/remote-sensing/report.pdf) |
-| Fluid mechanics | Drop rebound: [report](showcase/fluid-mechanics/report.pdf) |
-| Aerospace | Compressible flow, shock and acoustics: [report](showcase/aerospace/report.pdf) |
-| Chemistry | Enzymatic competition: [report](showcase/chemistry/report.pdf) |
-| Editable diagrams | Native Visio: [example file](showcase/visio/editable-diagrams.vsdx) |
+| 学科 | 案例与素材 | 证据类型 |
+| --- | --- | --- |
+| 测绘工程 | 点云配准：[对照材料包](showcase/surveying/comparison-package.zip) | 部分复现 |
+| 机械工程 | 轴承故障诊断：[报告](showcase/mechanical/report.pdf) | 部分复现 |
+| 集成电路 | 电路重绘与条件仿真：[报告](showcase/integrated-circuits/report.pdf) | 部分复现 |
+| 通信工程 | 无人机通信轨迹：[报告](showcase/communications/report.pdf) | 展示案例 |
+| 控制工程 | 参考图重建：[材料包](showcase/control/reference-guided-package.zip) | 展示案例 |
+| 生物医学工程 | 糖蛋白质组学计算：[报告](showcase/biomedical-engineering/report.pdf) | 部分复现 |
+| 计算机 | 时间序列预测：[报告](showcase/computer-science/report.pdf) | 部分复现 |
+| 电气工程 | 微电网谐波功率仿真：[报告](showcase/electrical-engineering/report.pdf) | 展示案例 |
+| 电子科学与技术 | 类脑电路：[报告](showcase/electronics/report.pdf) | 部分复现 |
+| 金融学 | 实验资产市场：[报告](showcase/finance/report.pdf) | 部分复现 |
+| 临床医学 | 公开数据死亡率分析：[报告](showcase/clinical-medicine/report.pdf) | 部分复现 |
+| 遥感测绘环境 | 城市绿地降温：[报告](showcase/remote-sensing/report.pdf) | 部分复现 |
+| 流体仿真 | 液滴回弹：[报告](showcase/fluid-mechanics/report.pdf) | 部分复现 |
+| 航空航天 | 压缩流、冲击与声学：[报告](showcase/aerospace/report.pdf) | 过程记录 |
+| 化学 | 酶竞争网络：[报告](showcase/chemistry/report.pdf) | 展示案例 |
+| 可编辑图件 | Visio 原生文件：[示例](showcase/visio/editable-diagrams.vsdx) | 展示案例 |
 
-Examples include redraws, partial reproductions and conditional simulations; see each source for its methods and limits. Reports are mainly in Chinese.
+案例包含重绘、部分复现及条件仿真，具体方法和局限请查看各自材料。
 
-### Videos and contact
 
-- [Watch project videos on Bilibili](https://space.bilibili.com/3707045870045338/upload/video) (Chinese).
-- Email: [2180785192@qq.com](mailto:2180785192@qq.com) · [xiuneng0@gmail.com](mailto:xiuneng0@gmail.com)
+## 视频与联系方式
 
-## What it helps with
+- [B 站：观看科研导师项目演示视频](https://space.bilibili.com/3707045870045338/upload/video)。
+- 邮箱：[2180785192@qq.com](mailto:2180785192@qq.com) · [xiuneng0@gmail.com](mailto:xiuneng0@gmail.com)
 
-- **Research design:** clarify questions, assumptions, evidence requirements, and feasibility risks.
-- **Manuscript review:** trace claims to evidence, flag gaps, and organize revisions and reviewer responses.
-- **Reproducible figures:** plan an auditable package with scripts, inputs, assumptions, and outputs.
+## 许可与来源
 
-The core instructions and most references are currently in Chinese. English-language performance has not been systematically evaluated.
-
-## Install and try
-
-1. Review the [skill instructions](research-mentor/SKILL.md) and accompanying scripts. Download this repository or the [preview ZIP](research-mentor-skill-preview.zip).
-2. Copy the complete `research-mentor` directory into the skills directory for your client. Documented project-level locations are `.agents/skills/` for Codex and `.claude/skills/` for Claude Code. Start a new session after installation. See the [OpenAI installation reference](https://developers.openai.com/api/reference/cli) and [Claude Code skills documentation](https://code.claude.com/docs/en/skills) for client-specific instructions.
-3. Ask for the skill by name or describe a suitable task. Keep `SKILL.md`, `references/`, and `scripts/` together. These installation instructions do not mean every client or workflow has been tested.
-
-### Example prompts
-
-**Plan a study**
-
-> Use Research Mentor to review this study plan: [paste question, methods and constraints]. Identify the claim, assumptions, feasible comparisons, missing evidence, and three next validation steps. Separate what is known from what requires checking.
-
-**Respond to reviewers**
-
-> Use Research Mentor to draft a point-by-point response to these reviewer comments: [paste comments and relevant manuscript excerpts]. For each point, identify the proposed response, manuscript change, and any evidence the authors still need to provide. Do not invent analyses or citations.
-
-**Prepare a reproducible figure**
-
-> Use Research Mentor to plan a figure package for these data: [describe data and desired figure]. Include a data dictionary, plotting script, assumptions and checks. If example data are needed, label them synthetic.
-
-These are starter prompts, not benchmark results. Outputs depend on the model, supplied material, available tools, and researcher review.
-
-## Dependencies and scope
-
-The core skill is text plus references; optional scripts and advanced workflows may require Python, plotting packages, or other software. Check the script and its documentation before running. The geology-specific module refers to a separate skill not included here. Figure scaffold commands are relative to the skill directory. The core instructions and most references are currently in Chinese; English-language performance has not been systematically evaluated.
-
-## Research integrity
-
-Researchers must verify sources, calculations, permissions and conclusions. Label synthetic data clearly. Generated figures and successful runs alone do not establish scientific validation.
-
-## Case studies
-
-Explore [cross-disciplinary demonstrations](showcase/) spanning research, simulation and editable diagrams. The linked reports describe their own methods and limitations; they are project-supplied materials, not independently audited benchmarks. Many comparisons are partial or conditional.
-
-## License
-
-Project skill and original documentation are MIT licensed. See [LICENSE](LICENSE). Demonstration materials can include third-party figures, data, or software with their own terms; see the [showcase licensing notes](showcase/#material-and-licensing-notes--素材与许可).
+项目 Skill 和原创文档采用 [MIT 许可证](LICENSE)。维护者已确认所提供的展示素材具有公开再分发授权。报告和海报可能包含第三方论文图件、数据或软件，它们仍适用各自的署名及再使用条款；MIT 不改变这些权利。详见[素材与许可说明](showcase/#material-and-licensing-notes--素材与许可)和各报告中的来源。

@@ -1,23 +1,76 @@
 # 科研导师 Research Mentor
 
-面向研究设计、证据审查、论文修改和可复现科研图表的 agent skill。
+**面向工程与应用科学的 AI 辅助科研工作流。**
 
-## 直观看效果
+支持研究设计、证据核查、仿真与论文复现过程记录，以及科研图表和论文修改。
 
-科研导师支持从 **科研问题与证据审查 → 研究设计 → 建模与计算 → 验证 → 图表与论文修改** 的 AI 辅助工作流。高级仿真依赖外部求解器和可视化软件，skill 本身不是求解器；结果仍需研究者核查。
+本仓库是 **Public Preview（公开预览版）**，包含部分工作流、脚本和案例。它是一项 agent skill，本身不是独立求解器。核心指令和大部分参考资料为中文；英文任务表现尚未系统评估。
 
-### 三维压缩流仿真演示
+[快速开始](#快速开始) · [重点案例](#重点案例aeroshock) · [产物示例](#产物示例) · [公开预览版](#公开预览版与完整工作流) · [浏览案例](#浏览案例展厅) · [B 站视频](https://space.bilibili.com/3707045870045338/upload/video) · [English](README.en.md)
 
-以下动图由项目提供的 AeroShock 原始视频转换，展示同一类仿真的不同视角，并非对 skill 的独立性能评测。
+▶ **[观看我们的 B 站科研演示视频](https://space.bilibili.com/3707045870045338/upload/video)** — 点击进入视频主页，查看科研助手演示和研究流程讲解。
 
-| Mach 5.93：压力、密度与温度场 | 尾流：压力、温度与速度 |
+## 快速开始
+
+1. 阅读 [skill 指令](research-mentor/SKILL.md)与脚本，下载本仓库或[公开预览版 ZIP](research-mentor-skill-preview.zip)。
+2. 将完整的 `research-mentor` 文件夹复制到客户端的 skills 目录，保留 `SKILL.md`、`references/` 和 `scripts/`。项目级位置可参考 Codex 的 `.agents/skills/` 和 Claude Code 的 `.claude/skills/`；开启新会话，并查看 [Codex 安装参考](https://developers.openai.com/api/reference/cli)及 [Claude Code 文档](https://code.claude.com/docs/en/skills)。这些路径是使用指引，不代表所有客户端或工作流均已测试。
+3. 提供真实研究方案，尝试下面的提示词：
+
+   ```text
+   使用科研导师审查以下研究方案：[粘贴研究问题、拟用方法、已有证据和约束]。列出关键假设、可行性风险、证据缺口和三个下一步验证事项；区分已确认事实与待核查事项，不要编造来源或结果。
+   ```
+
+   预期得到研究设计诊断、证据缺口与后续核查清单。提示词不是已记录的性能评测；输出受模型、资料、可用工具和研究者审查影响。已有过程材料可先看 [AeroShock 案例](#重点案例aeroshock)。
+
+## B 站视频演示
+
+[![B 站视频主页截图，展示三条科研演示视频封面](showcase/media/bilibili-video-showcase.png)](https://space.bilibili.com/3707045870045338/upload/video)
+
+点击上方视频封面，进入 **「泽霖同学-ai」B 站主页**选择播放。截图中的视频包括材料信息学科研作业、研究生科研进阶课，以及 AI 科研助手的论文、投稿和绘图演示。
+
+## 重点案例：AeroShock
+
+![Mach 5.93 压力、密度和温度场动态预览](showcase/media/aeroshock-fields.gif)
+
+- **研究任务：** 研究名义几何下的 Mach 5.93 流场，并将选定流场和压力结果与 NASA-TM-84489 图版对照。
+- **项目工作流：** 项目报告记录了三维数值计算、场数据读回和图版对照。现有材料没有区分哪些步骤由科研导师或人工完成，因此不能据此归因具体 Skill 功劳。OpenFOAM 负责数值求解；原视频标注使用 ParaView 提取与展示场数据。Skill 本身不求解流场。
+- **可查看产物：** [项目报告](showcase/aerospace/report.pdf)包含对照图、数值检查和状态表；可观看[原始流场视频](showcase/media/aeroshock-fields.mp4)。报告提及归档的运行文件和日志，但本仓库未单独提供这些文件。
+- **验证状态：** 报告记载了三档网格、半 CFL 续算及对 NASA 图版读点的条件性对照；参考压力、测点归属与逐点实验数据仍待核实，NASA 定量验证为 **REVIEW_REQUIRED（需复核）**，渐近收敛和独立实验仍待完成。
+
+报告将 Mach 5.93 算例与独立的 Mach 4 返回舱算例区分开；仿真运行或图像相似不能单独证明物理验证。展厅另有[尾流视频](showcase/media/aeroshock-wake.mp4)和[动图预览](showcase/media/aeroshock-wake.gif)。
+
+## 产物示例
+
+### 一次有证据边界的修改
+
+**示意示例**：依据 AeroShock 报告的证据与局限编写，不是取自真实稿件的修改记录，也不是已记录的 Skill 输出。
+
+| 修改前：证据不足的推断 | 修改后：与证据一致的表述 |
 | --- | --- |
-| ![压力、密度和温度场随时间变化](showcase/media/aeroshock-fields.gif) | ![尾流压力和速度可视化](showcase/media/aeroshock-wake.gif) |
-| [观看原始视频](showcase/media/aeroshock-fields.mp4) | [观看原始视频](showcase/media/aeroshock-wake.mp4) |
+| “仿真与 NASA 图版一致，证明模型已得到验证。” | “仿真在推算参考压力条件下与 NASA 图版读点进行了对照。定量一致性仍需复核；测点归属、参考压力、逐点实验数据、收敛性和独立验证仍需检查。” |
 
-原视频标注使用 OpenFOAM 和 ParaView。这里展示的是数值可视化；成功运行或视觉相似不等于完成实验验证或网格收敛验证。项目报告说明部分收敛及独立验证仍待补充，NASA 定量对照需复核。详见[航空航天报告](showcase/aerospace/report.pdf)。
+**查看实际材料：** [AeroShock 报告](showcase/aerospace/report.pdf)包含流场图、条件对照、已报告的检查和待验证事项；[控制工程材料包](showcase/control/reference-guided-package.zip)包含参考图引导重建及审计材料。这些是项目提供的材料，并非对 Skill 的独立评测。
 
-### 更多展示
+## 公开预览版与完整工作流
+
+| 范围 | 可以查看的内容 |
+| --- | --- |
+| 本仓库已提供 | [可安装 Skill](research-mentor/)、参考资料和脚本，涵盖研究设计预检、证据审查、论文修改和可复现图件规划；部分脚本或工作流需要 Python、绘图库或其他软件。 |
+| 案例材料已展示 | [AeroShock 报告和视频](#重点案例aeroshock)记录仿真工作流；[跨学科展厅](showcase/)提供项目报告、部分复现和演示材料。这些材料本身不能证明具体步骤由 Skill 完成。 |
+| 完整工作流 | 独立完整版的能力范围及新增能力的成果证据**待维护者确认**；本表暂不宣称未经确认的完整版能力。 |
+
+地质学路线引用的独立 Skill 不在本仓库中；图件脚手架命令以 Skill 目录为相对路径。研究者需核查来源、计算、授权与结论，合成数据应明确标注。结果受模型、输入、可用工具和人工审查影响。
+
+## 浏览案例展厅
+
+**证据类型：**“过程记录”链接已有视频或工作流报告；“部分复现”指有范围限制的对照或复跑；“展示案例”指项目提供的示意、图件或条件模型。它们均不代表独立验证。目前没有将案例标为“可独立运行示例”，因为所需输入和独立运行说明尚未确认。
+
+[观看 AeroShock 尾流视频](showcase/media/aeroshock-wake.mp4) · [动图预览](showcase/media/aeroshock-wake.gif) · [完整案例索引](showcase/)
+
+### 案例封面
+
+以下海报属于**展示案例**，包含示意图和项目报告结果；具体方法、证据和局限请查看所链接的报告。
+
 
 | 多物理场建模 | 城市绿地降温研究 |
 | --- | --- |
@@ -52,7 +105,7 @@
 
 <table>
 <tr><th width="50%">神经科学：单细胞分析</th><th width="50%">认知科学：艺术与感知</th></tr>
-<tr><td width="50%"><a href="showcase/media/neuroscience-poster.png"><img src="showcase/media/neuroscience-poster.png" width="400" alt="神经科学案例封面"></a></td><td width="50%"><a href="showcase/media/cognitive-science-poster.png"><img src="showcase/media/cognitive-science-poster.png" width="400" alt="认知科学案例封面"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="showcase/media/neuroscience-poster.png"><img src="showcase/media/neuroscience-poster.png" width="600" alt="神经科学案例封面"></a></td><td width="50%" valign="top"><a href="showcase/media/cognitive-science-poster.png"><img src="showcase/media/cognitive-science-poster.png" width="600" alt="认知科学案例封面"></a></td></tr>
 <tr><td>项目提供的源数据重绘与部分队列探索性重算展示，复现范围见海报。</td><td>项目提供的行为与 EEG/ERP 论文案例展示，复现范围见海报。</td></tr>
 </table>
 
@@ -60,44 +113,33 @@
 
 ### 全部学科与案例
 
-| 学科 | 案例与素材 |
-| --- | --- |
-| 测绘工程 | 点云配准：[对照材料包](showcase/surveying/comparison-package.zip) |
-| 机械工程 | 轴承故障诊断：[报告](showcase/mechanical/report.pdf) |
-| 集成电路 | 电路重绘与条件仿真：[报告](showcase/integrated-circuits/report.pdf) |
-| 通信工程 | 无人机通信轨迹：[报告](showcase/communications/report.pdf) |
-| 控制工程 | 参考图重建：[材料包](showcase/control/reference-guided-package.zip) |
-| 生物医学工程 | 糖蛋白质组学计算：[报告](showcase/biomedical-engineering/report.pdf) |
-| 计算机 | 时间序列预测：[报告](showcase/computer-science/report.pdf) |
-| 电气工程 | 微电网谐波功率仿真：[报告](showcase/electrical-engineering/report.pdf) |
-| 电子科学与技术 | 类脑电路：[报告](showcase/electronics/report.pdf) |
-| 金融学 | 实验资产市场：[报告](showcase/finance/report.pdf) |
-| 临床医学 | 公开数据死亡率分析：[报告](showcase/clinical-medicine/report.pdf) |
-| 遥感测绘环境 | 城市绿地降温：[报告](showcase/remote-sensing/report.pdf) |
-| 流体仿真 | 液滴回弹：[报告](showcase/fluid-mechanics/report.pdf) |
-| 航空航天 | 压缩流、冲击与声学：[报告](showcase/aerospace/report.pdf) |
-| 化学 | 酶竞争网络：[报告](showcase/chemistry/report.pdf) |
-| 可编辑图件 | Visio 原生文件：[示例](showcase/visio/editable-diagrams.vsdx) |
+| 学科 | 案例与素材 | 证据类型 |
+| --- | --- | --- |
+| 测绘工程 | 点云配准：[对照材料包](showcase/surveying/comparison-package.zip) | 部分复现 |
+| 机械工程 | 轴承故障诊断：[报告](showcase/mechanical/report.pdf) | 部分复现 |
+| 集成电路 | 电路重绘与条件仿真：[报告](showcase/integrated-circuits/report.pdf) | 部分复现 |
+| 通信工程 | 无人机通信轨迹：[报告](showcase/communications/report.pdf) | 展示案例 |
+| 控制工程 | 参考图重建：[材料包](showcase/control/reference-guided-package.zip) | 展示案例 |
+| 生物医学工程 | 糖蛋白质组学计算：[报告](showcase/biomedical-engineering/report.pdf) | 部分复现 |
+| 计算机 | 时间序列预测：[报告](showcase/computer-science/report.pdf) | 部分复现 |
+| 电气工程 | 微电网谐波功率仿真：[报告](showcase/electrical-engineering/report.pdf) | 展示案例 |
+| 电子科学与技术 | 类脑电路：[报告](showcase/electronics/report.pdf) | 部分复现 |
+| 金融学 | 实验资产市场：[报告](showcase/finance/report.pdf) | 部分复现 |
+| 临床医学 | 公开数据死亡率分析：[报告](showcase/clinical-medicine/report.pdf) | 部分复现 |
+| 遥感测绘环境 | 城市绿地降温：[报告](showcase/remote-sensing/report.pdf) | 部分复现 |
+| 流体仿真 | 液滴回弹：[报告](showcase/fluid-mechanics/report.pdf) | 部分复现 |
+| 航空航天 | 压缩流、冲击与声学：[报告](showcase/aerospace/report.pdf) | 过程记录 |
+| 化学 | 酶竞争网络：[报告](showcase/chemistry/report.pdf) | 展示案例 |
+| 可编辑图件 | Visio 原生文件：[示例](showcase/visio/editable-diagrams.vsdx) | 展示案例 |
 
 案例包含重绘、部分复现及条件仿真，具体方法和局限请查看各自材料。
 
-### 视频与联系
 
-- [在 B 站观看项目演示视频](https://space.bilibili.com/3707045870045338/upload/video)。
+## 视频与联系方式
+
+- [B 站：观看科研导师项目演示视频](https://space.bilibili.com/3707045870045338/upload/video)。
 - 邮箱：[2180785192@qq.com](mailto:2180785192@qq.com) · [xiuneng0@gmail.com](mailto:xiuneng0@gmail.com)
 
-这是公开发布前草稿。将完整的 [`research-mentor`](research-mentor/) 文件夹（或从 [预发布 ZIP](research-mentor-skill-preview.zip) 解压）复制到客户端配置的 skills 目录，并按客户端说明刷新；保留参考资料和脚本。核心内容主要为中文，跨客户端兼容性尚未系统测试。
+## 许可与来源
 
-项目级安装位置可参考：Codex 的 `.agents/skills/`，以及 Claude Code 的 `.claude/skills/`。安装后开启新会话，并参考 [Codex 安装说明](https://developers.openai.com/api/reference/cli)和 [Claude Code 文档](https://code.claude.com/docs/en/skills)。安装前请阅读 skill 指令和需要运行的脚本。
-
-试用示例：
-
-- 研究设计：“审查以下研究方案，列出假设、证据缺口和下一步验证计划。”
-- 审稿回复：“基于审稿意见和稿件片段，逐条整理回复、修改位置及仍需补充的证据；不要编造分析或引用。”
-- 科研图表：“依据我提供的数据规划可复现图件包，列出脚本、数据字典、假设和检查项；示例数据明确标注为合成数据。”
-
-这些提示只是使用示例，不是性能评测结果；实际输出取决于模型、输入资料和可用工具。
-
-浏览[跨学科演示材料](showcase/)：涵盖研究、仿真与可编辑图件。报告由项目提供，需结合各自的复现范围和限制阅读，不能视为独立性能评测。
-
-研究者需独立核查引用、计算和结论；合成数据必须明确标注。项目 skill 和原创文档采用 [MIT 许可证](LICENSE)；演示材料中的第三方图件、数据和软件适用各自条款，详见[素材说明](showcase/)。[English](README.md)
+项目 Skill 和原创文档采用 [MIT 许可证](LICENSE)。维护者已确认所提供的展示素材具有公开再分发授权。报告和海报可能包含第三方论文图件、数据或软件，它们仍适用各自的署名及再使用条款；MIT 不改变这些权利。详见[素材与许可说明](showcase/#material-and-licensing-notes--素材与许可)和各报告中的来源。

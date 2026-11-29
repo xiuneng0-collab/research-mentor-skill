@@ -30,6 +30,44 @@ The source video identifies OpenFOAM and ParaView. These are numerical visualiza
 
 These posters combine illustrations and project-reported results; they are presentation materials, not independent validation. Explore the [full cross-disciplinary showcase](showcase/) for all available fields, reports, and licensing notes.
 
+| Aerospace simulation | Fluid mechanics: drop rebound |
+| --- | --- |
+| [![Aerospace simulation poster](showcase/media/aerospace-poster.png)](showcase/aerospace/report.pdf) | [![Drop rebound poster](showcase/media/droplet-poster.png)](showcase/fluid-mechanics/report.pdf) |
+| [Aerospace report](showcase/aerospace/report.pdf) | [Fluid mechanics report](showcase/fluid-mechanics/report.pdf) |
+
+| Finance: experimental asset markets | Biomedical engineering: glycoproteomics |
+| --- | --- |
+| [![Finance reproduction poster](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![Biomedical engineering poster](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
+| [Finance report](showcase/finance/report.pdf) | [Biomedical engineering report](showcase/biomedical-engineering/report.pdf) |
+
+### All fields and examples
+
+| Field | Example and material |
+| --- | --- |
+| Surveying | Point-cloud registration: [comparison package](showcase/surveying/comparison-package.zip) |
+| Mechanical engineering | Bearing-fault diagnosis: [report](showcase/mechanical/report.pdf) |
+| Integrated circuits | Circuit redraw and conditional simulation: [report](showcase/integrated-circuits/report.pdf) |
+| Communications | UAV communication trajectories: [report](showcase/communications/report.pdf) |
+| Control engineering | Reference-guided figure reconstruction: [package](showcase/control/reference-guided-package.zip) |
+| Biomedical engineering | Glycoproteomics calculations: [report](showcase/biomedical-engineering/report.pdf) |
+| Computer science | Time-series forecasting: [report](showcase/computer-science/report.pdf) |
+| Electrical engineering | Microgrid harmonic-power simulation: [report](showcase/electrical-engineering/report.pdf) |
+| Electronics | Neuromorphic circuits: [report](showcase/electronics/report.pdf) |
+| Finance | Experimental asset markets: [report](showcase/finance/report.pdf) |
+| Clinical research | Published-data mortality analysis: [report](showcase/clinical-medicine/report.pdf) |
+| Remote sensing and environment | Urban cooling: [report](showcase/remote-sensing/report.pdf) |
+| Fluid mechanics | Drop rebound: [report](showcase/fluid-mechanics/report.pdf) |
+| Aerospace | Compressible flow, shock and acoustics: [report](showcase/aerospace/report.pdf) |
+| Chemistry | Enzymatic competition: [report](showcase/chemistry/report.pdf) |
+| Editable diagrams | Native Visio: [example file](showcase/visio/editable-diagrams.vsdx) |
+
+Examples include redraws, partial reproductions and conditional simulations; see each source for its methods and limits. Reports are mainly in Chinese.
+
+### Videos and contact
+
+- [Watch project videos on Bilibili](https://space.bilibili.com/3707045870045338/upload/video) (Chinese).
+- Email: [2180785192@qq.com](mailto:2180785192@qq.com) · [xiuneng0@gmail.com](mailto:xiuneng0@gmail.com)
+
 ## What it helps with
 
 - **Research design:** clarify questions, assumptions, evidence requirements, and feasibility risks.

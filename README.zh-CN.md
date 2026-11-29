@@ -26,6 +26,44 @@
 
 海报包含示意图和项目报告的结果，属于展示素材，不能替代独立验证。更多学科、报告及许可说明见[完整跨学科案例](showcase/)。
 
+| 航空航天仿真 | 流体力学：液滴回弹 |
+| --- | --- |
+| [![航空航天仿真海报](showcase/media/aerospace-poster.png)](showcase/aerospace/report.pdf) | [![液滴回弹案例海报](showcase/media/droplet-poster.png)](showcase/fluid-mechanics/report.pdf) |
+| [查看航空航天报告](showcase/aerospace/report.pdf) | [查看流体力学报告](showcase/fluid-mechanics/report.pdf) |
+
+| 金融学：实验资产市场 | 生物医学工程：糖蛋白质组学 |
+| --- | --- |
+| [![金融论文复现海报](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![生物医学工程案例海报](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
+| [查看金融学报告](showcase/finance/report.pdf) | [查看生物医学工程报告](showcase/biomedical-engineering/report.pdf) |
+
+### 全部学科与案例
+
+| 学科 | 案例与素材 |
+| --- | --- |
+| 测绘工程 | 点云配准：[对照材料包](showcase/surveying/comparison-package.zip) |
+| 机械工程 | 轴承故障诊断：[报告](showcase/mechanical/report.pdf) |
+| 集成电路 | 电路重绘与条件仿真：[报告](showcase/integrated-circuits/report.pdf) |
+| 通信工程 | 无人机通信轨迹：[报告](showcase/communications/report.pdf) |
+| 控制工程 | 参考图重建：[材料包](showcase/control/reference-guided-package.zip) |
+| 生物医学工程 | 糖蛋白质组学计算：[报告](showcase/biomedical-engineering/report.pdf) |
+| 计算机 | 时间序列预测：[报告](showcase/computer-science/report.pdf) |
+| 电气工程 | 微电网谐波功率仿真：[报告](showcase/electrical-engineering/report.pdf) |
+| 电子科学与技术 | 类脑电路：[报告](showcase/electronics/report.pdf) |
+| 金融学 | 实验资产市场：[报告](showcase/finance/report.pdf) |
+| 临床医学 | 公开数据死亡率分析：[报告](showcase/clinical-medicine/report.pdf) |
+| 遥感测绘环境 | 城市绿地降温：[报告](showcase/remote-sensing/report.pdf) |
+| 流体仿真 | 液滴回弹：[报告](showcase/fluid-mechanics/report.pdf) |
+| 航空航天 | 压缩流、冲击与声学：[报告](showcase/aerospace/report.pdf) |
+| 化学 | 酶竞争网络：[报告](showcase/chemistry/report.pdf) |
+| 可编辑图件 | Visio 原生文件：[示例](showcase/visio/editable-diagrams.vsdx) |
+
+案例包含重绘、部分复现及条件仿真，具体方法和局限请查看各自材料。
+
+### 视频与联系
+
+- [在 B 站观看项目演示视频](https://space.bilibili.com/3707045870045338/upload/video)。
+- 邮箱：[2180785192@qq.com](mailto:2180785192@qq.com) · [xiuneng0@gmail.com](mailto:xiuneng0@gmail.com)
+
 这是公开发布前草稿。将完整的 [`research-mentor`](research-mentor/) 文件夹（或从 [预发布 ZIP](research-mentor-skill-preview.zip) 解压）复制到客户端配置的 skills 目录，并按客户端说明刷新；保留参考资料和脚本。核心内容主要为中文，跨客户端兼容性尚未系统测试。
 
 项目级安装位置可参考：Codex 的 `.agents/skills/`，以及 Claude Code 的 `.claude/skills/`。安装后开启新会话，并参考 [Codex 安装说明](https://developers.openai.com/api/reference/cli)和 [Claude Code 文档](https://code.claude.com/docs/en/skills)。安装前请阅读 skill 指令和需要运行的脚本。

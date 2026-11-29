@@ -36,12 +36,26 @@
 | [![金融论文复现海报](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![生物医学工程案例海报](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
 | [查看金融学报告](showcase/finance/report.pdf) | [查看生物医学工程报告](showcase/biomedical-engineering/report.pdf) |
 
+### 更多工科与人工智能封面
+
+| 脑启发计算 | 集成电路与 EDA |
+| --- | --- |
+| [![脑启发计算案例封面](showcase/media/neuromorphic-poster.png)](showcase/electronics/report.pdf) | [![集成电路与 EDA 案例封面](showcase/media/integrated-circuits-poster.png)](showcase/integrated-circuits/report.pdf) |
+| 作者数据重绘、电路复跑与条件模型；[查看报告](showcase/electronics/report.pdf)。 | 电路重绘与条件仿真；参数和结果与原文存在差异。[查看报告](showcase/integrated-circuits/report.pdf)。 |
+
+**计算机：SparseTSF 时间序列预测**
+
+[<img src="showcase/media/sparsetsf-poster.png" width="400" alt="SparseTSF 时间序列预测案例封面">](showcase/computer-science/report.pdf)
+
+项目提供的案例概览，具体方法和范围见[报告](showcase/computer-science/report.pdf)。
+
 ### 神经科学与认知科学案例封面
 
-| 神经科学：单细胞分析 | 认知科学：艺术与感知 |
-| --- | --- |
-| [![神经科学案例封面](showcase/media/neuroscience-poster.png)](showcase/media/neuroscience-poster.png) | [![认知科学案例封面](showcase/media/cognitive-science-poster.png)](showcase/media/cognitive-science-poster.png) |
-| 项目提供的源数据重绘与部分队列探索性重算展示，复现范围见海报说明。 | 项目提供的三篇论文行为与 EEG/ERP 案例展示，复现范围见海报说明。 |
+<table>
+<tr><th width="50%">神经科学：单细胞分析</th><th width="50%">认知科学：艺术与感知</th></tr>
+<tr><td width="50%"><a href="showcase/media/neuroscience-poster.png"><img src="showcase/media/neuroscience-poster.png" width="400" alt="神经科学案例封面"></a></td><td width="50%"><a href="showcase/media/cognitive-science-poster.png"><img src="showcase/media/cognitive-science-poster.png" width="400" alt="认知科学案例封面"></a></td></tr>
+<tr><td>项目提供的源数据重绘与部分队列探索性重算展示，复现范围见海报。</td><td>项目提供的行为与 EEG/ERP 论文案例展示，复现范围见海报。</td></tr>
+</table>
 
 这两张封面属于项目展示素材，不能作为独立性能评测；相应案例的完整报告和代码目前尚未放入仓库。第三方内容仍适用各自条款，见[素材说明](showcase/#material-and-licensing-notes--素材与许可)。
 

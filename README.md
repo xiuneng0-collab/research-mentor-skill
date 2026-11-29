@@ -40,12 +40,26 @@ These posters combine illustrations and project-reported results; they are prese
 | [![Finance reproduction poster](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![Biomedical engineering poster](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
 | [Finance report](showcase/finance/report.pdf) | [Biomedical engineering report](showcase/biomedical-engineering/report.pdf) |
 
+### More engineering and AI covers
+
+| Neuromorphic computing | Integrated circuits and EDA |
+| --- | --- |
+| [![Neuromorphic computing case-study cover](showcase/media/neuromorphic-poster.png)](showcase/electronics/report.pdf) | [![Integrated circuits and EDA case-study cover](showcase/media/integrated-circuits-poster.png)](showcase/integrated-circuits/report.pdf) |
+| Author-data redraws, circuit reruns and conditional models; [read the report](showcase/electronics/report.pdf). | Circuit redraw and conditional simulations; parameters and results differ from the paper. [Read the report](showcase/integrated-circuits/report.pdf). |
+
+**Computer science: SparseTSF time-series forecasting**
+
+[<img src="showcase/media/sparsetsf-poster.png" width="400" alt="SparseTSF time-series forecasting case-study cover">](showcase/computer-science/report.pdf)
+
+Project-supplied case overview; see the [report](showcase/computer-science/report.pdf) for methods and scope.
+
 ### Neuroscience and cognitive science
 
-| Neuroscience: single-cell analysis | Cognitive science: art and perception |
-| --- | --- |
-| [![Neuroscience case-study cover](showcase/media/neuroscience-poster.png)](showcase/media/neuroscience-poster.png) | [![Cognitive science case-study cover](showcase/media/cognitive-science-poster.png)](showcase/media/cognitive-science-poster.png) |
-| Project-supplied overview of source-data redraw and exploratory partial cohort reanalysis; see the stated scope in the poster. | Project-supplied overview of three paper-based behavioral and EEG/ERP examples; see the stated scope in the poster. |
+<table>
+<tr><th width="50%">Neuroscience: single-cell analysis</th><th width="50%">Cognitive science: art and perception</th></tr>
+<tr><td width="50%"><a href="showcase/media/neuroscience-poster.png"><img src="showcase/media/neuroscience-poster.png" width="400" alt="Neuroscience case-study cover"></a></td><td width="50%"><a href="showcase/media/cognitive-science-poster.png"><img src="showcase/media/cognitive-science-poster.png" width="400" alt="Cognitive science case-study cover"></a></td></tr>
+<tr><td>Project-supplied source-data redraw and exploratory partial cohort reanalysis; see the poster for scope.</td><td>Project-supplied behavioral and EEG/ERP paper examples; see the poster for scope.</td></tr>
+</table>
 
 These covers are project-supplied presentation materials, not independent benchmarks; the underlying case reports and code for these two posters are not included in this repository. Third-party content retains its own terms; see the [material notes](showcase/#material-and-licensing-notes--素材与许可).
 

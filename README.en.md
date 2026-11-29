@@ -12,6 +12,15 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 
 ▶ **[Watch our research demonstrations on Bilibili](https://space.bilibili.com/3707045870045338/upload/video)** — visit our video channel for Chinese-language demonstrations and research walkthroughs.
 
+## Contents
+
+- [Quick Start and installation](#quick-start)
+- [Bilibili videos](#video-demonstrations-on-bilibili) · [Douyin account](#douyin-account)
+- [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
+- [Public Preview and full workflow](#public-preview-and-full-workflow)
+- [Explore the showcase](#explore-the-showcase) · [All fields and examples](#all-fields-and-examples)
+- [Videos and contact](#videos-and-contact) · [License and attribution](#license-and-attribution) · [中文说明](README.md)
+
 ## Quick Start
 
 1. Review the [skill instructions](research-mentor/SKILL.md) and scripts. Download this repository or the [Public Preview ZIP](research-mentor-skill-preview.zip).
@@ -29,6 +38,12 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 [![Bilibili channel screenshot showing three research demonstration video covers](showcase/media/bilibili-video-showcase.png)](https://space.bilibili.com/3707045870045338/upload/video)
 
 Explore videos on research workflows, material-informatics assignments and graduate research. This image is a screenshot of the video listing; click it to open the channel and choose a video. Videos are in Chinese.
+
+## Douyin account
+
+Find **修能** on Douyin by searching the account ID **`zelintongxue`**. The screenshot shows the account and its work; displayed counts and posts may change.
+
+![Douyin account page and featured posts](showcase/media/douyin-profile.png)
 
 ## Featured Case: AeroShock
 

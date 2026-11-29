@@ -12,6 +12,15 @@
 
 ▶ **[观看我们的 B 站科研演示视频](https://space.bilibili.com/3707045870045338/upload/video)** — 点击进入视频主页，查看科研助手演示和研究流程讲解。
 
+## 目录
+
+- [快速开始与安装](#快速开始)
+- [B 站视频演示](#b-站视频演示) · [抖音账号](#抖音账号)
+- [重点案例：AeroShock](#重点案例aeroshock) · [产物示例](#产物示例)
+- [公开预览版与完整工作流](#公开预览版与完整工作流)
+- [浏览案例展厅](#浏览案例展厅) · [全部学科与案例](#全部学科与案例)
+- [视频与联系方式](#视频与联系方式) · [许可与来源](#许可与来源) · [English](README.en.md)
+
 ## 快速开始
 
 1. 阅读 [skill 指令](research-mentor/SKILL.md)与脚本，下载本仓库或[公开预览版 ZIP](research-mentor-skill-preview.zip)。
@@ -29,6 +38,12 @@
 [![B 站视频主页截图，展示三条科研演示视频封面](showcase/media/bilibili-video-showcase.png)](https://space.bilibili.com/3707045870045338/upload/video)
 
 点击上方视频封面，进入 **「泽霖同学-ai」B 站主页**选择播放。截图中的视频包括材料信息学科研作业、研究生科研进阶课，以及 AI 科研助手的论文、投稿和绘图演示。
+
+## 抖音账号
+
+**修能** · 抖音号：**`zelintongxue`**。可在抖音搜索该账号，查看科研 Skill 相关内容。下图为账号页面截图，作品及显示数据以抖音实时页面为准。
+
+![修能的抖音账号页面与作品展示](showcase/media/douyin-profile.png)
 
 ## 重点案例：AeroShock
 

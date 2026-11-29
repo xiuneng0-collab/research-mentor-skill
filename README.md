@@ -16,7 +16,7 @@ The core instructions and most references are currently in Chinese. English-lang
 
 ## Try locally
 
-Copy the complete [`research-mentor`](research-mentor/) folder (the older [preview ZIP](research-mentor-skill-preview.zip) retains the previous folder name) into your agent's configured skills directory and refresh discovery according to your client. Keep `SKILL.md`, `references`, and `scripts` together. Exact installation paths and client compatibility have not yet been verified. Review instructions and scripts before use.
+Copy the complete [`research-mentor`](research-mentor/) folder (or extract [the preview ZIP](research-mentor-skill-preview.zip)) into your agent's configured skills directory and refresh discovery according to your client. Keep `SKILL.md`, `references`, and `scripts` together. Exact installation paths and client compatibility have not yet been verified. Review instructions and scripts before use.
 
 Example: “Review this study plan. Identify its main claim, assumptions, missing evidence, and the next validation steps. Separate supported conclusions from hypotheses.”
 

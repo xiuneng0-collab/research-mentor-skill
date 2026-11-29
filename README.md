@@ -46,8 +46,8 @@ Researchers must verify sources, calculations, permissions and conclusions. Labe
 
 ## Case studies
 
-The team supplied images for simulation and reproduction projects. Code, data permissions, validation reports and scope are being collected; quantitative claims require supporting evidence.
+Explore [cross-disciplinary demonstrations](showcase/) spanning research, simulation and editable diagrams. The linked reports describe their own methods and limitations; they are project-supplied materials, not independently audited benchmarks. Many comparisons are partial or conditional.
 
 ## License
 
-MIT licensed. See [LICENSE](LICENSE). Referenced papers, external datasets, and third-party software are subject to their own terms.
+Project skill and original documentation are MIT licensed. See [LICENSE](LICENSE). Demonstration materials can include third-party figures, data, or software with their own terms; see the [showcase licensing notes](showcase/#material-and-licensing-notes--素材与许可).

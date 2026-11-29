@@ -4,7 +4,7 @@ A research assistant skill for study planning, evidence review, manuscript revis
 
 [中文说明](README.zh-CN.md)
 
-> Pre-release draft: license, third-party rights, compatibility, and case-study evidence are under review.
+> Preview release: compatibility and case-study evidence are under review.
 
 ## What it helps with
 
@@ -50,4 +50,4 @@ The team supplied images for simulation and reproduction projects. Code, data pe
 
 ## License
 
-No license has been selected. Do not assume reuse rights. Third-party material requires provenance and rights review before publication.
+MIT licensed. See [LICENSE](LICENSE). Referenced papers, external datasets, and third-party software are subject to their own terms.

@@ -1,6 +1,7 @@
 ---
 name: research-mentor
 description: Research mentoring for study design, evidence and originality review, manuscript revision, peer-review responses, and reproducible scientific figures. 支持科研选题、证据链审查、论文修改、审稿回复及可复现科研图表。
+license: MIT
 ---
 
 # 科研导师 skill

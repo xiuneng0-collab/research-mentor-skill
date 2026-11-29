@@ -1,6 +1,6 @@
 # Research Mentor
 
-![Research Mentor / 科研导师 — research workflow cover](showcase/media/research-mentor-cover.png)
+![Research Mentor / 科研导师 — research workflow cover](showcase/media/research-mentor-cover-v2.png)
 
 **An AI research workflow for engineering and applied science.**
 

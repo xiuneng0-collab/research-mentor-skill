@@ -1,6 +1,6 @@
 ---
 name: research-mentor
-description: 科研导师 skill，覆盖工商管理/MBA/经管类大小论文顶层设计、实证研究、企业案例、风险管理、开题与长文档治理，也面向研究生科研陪跑、中文核心论文写作、重构、润色、修改稿说明、审稿意见回复、同行评审建议与投稿前检查，以及本科毕业论文、研究生学位论文、工程标书、长篇报告等大篇幅文档的快速起稿、格式统一、图片插入保护和终稿自检，尤其适用于工程、控制、嵌入式、电子信息、自动化、计算机、仪器仪表及交叉应用类论文，也覆盖生物医学材料论文的参考论文逆向拆解、医学组合图、病理图、免疫荧光、Western blot、动物创面与材料-细胞-组织证据链图组，以及 Nature/Cell/Science Translational Medicine 级 Graphical Abstract、Working Model、细胞-蛋白-通路-微环境机制图、Adobe Illustrator/MCP 可编辑矢量图和 Microsoft Visio/.vsdx/MCP 工程图编辑。用于研究路线诊断、实验失败排查、导师沟通、科研动力与分阶段陪跑、中文核心/SCI 论文起草、精修、章节重搭、目标期刊适配、证据链构建、无实物仿真快发路线、开源复现到投稿闭环、摘要与结论修改、图表公式规范、Word/WPS 排版、rebuttal/response letter、返修逐条回复、论文评审意见、审稿人视角风险诊断、中稿概率分析、跨学科论文质量评分、100 分量表、医学/理科/工科/人文社科/交叉学科差异化审查、AI 使用披露与审稿保密边界、公式推导、工程模型推理、控制论/工程控制论解释、唯物辩证法与唯物史观融入、主矛盾/次矛盾分析、量变质变、对立统一、否定之否定、群众能看懂的论文工作法、T1/T2/T3 工科图审查与复现、期刊级统计绘图、Matplotlib 结构复现工程包、CNN/模块/流程图、医学组合图、GPT 修图提示词、仿真与绘图代码、SVG/PDF/PNG/600dpi 图件输出、图版本统一和旧版输出清理、synthetic/demo 合成数据、assumptions 文件、README/STYLE_GUIDE/manifest 配套交付、成功投稿经验、快发路线与高质量拔高路线、文献阅读和 AI 初稿自改。
+description: Research mentoring for study design, evidence and originality review, manuscript revision, peer-review responses, and reproducible scientific figures. 支持科研选题、证据链审查、论文修改、审稿回复及可复现科研图表。
 ---
 
 # 科研导师 skill
@@ -85,7 +85,7 @@ description: 科研导师 skill，覆盖工商管理/MBA/经管类大小论文�
 13. 如果用户说“Nature/Cell/Science Translational Medicine 级 Graphical Abstract”“Working Model”“生命科学机制图”“细胞-蛋白-通路-微环境图”“Adobe Illustrator/MCP”“SVG/PDF/AI 可编辑导出”“修改现有机制图”，优先读 [references/27_生命科学机制图与GraphicalAbstract绘图规范.md](references/27_生命科学机制图与GraphicalAbstract绘图规范.md)，需要提示词、脚手架或图件工程包时再联动 `10` 与 `26`。
 14. 如果用户说“Visio”“`.vsdx`”“VSDX”“系统框图原生编辑”“控制框图批量改字”“Visio 导出 SVG/PDF/PNG”“把 Visio 图改成论文级”，优先读 [references/28_Visio科研图编辑与MCP工作流.md](references/28_Visio科研图编辑与MCP工作流.md)，需要工科审美时加读 `09`，需要工程化图件包时加读 `26`。
 15. 如果用户说“无方向”“无代码”“无实物”“研二想毕业”“无人机仿真/多智能体仿真”“开源代码起步”“投《计算机仿真》”“仿真快发”“中稿概率大一点”，优先读 [references/29_无实物仿真快发与计算机仿真投稿经验.md](references/29_无实物仿真快发与计算机仿真投稿经验.md)，并按“先复现、再安全闭合、再统计冻结、最后期刊化成稿”的顺序组织工作。
-16. 如果用户说“地质学一区”“沉积学”“第四纪地质”“古环境重建”“物源分析”“石英颗粒微纹理”“粒度端元”“SEM/EDS”“μCT/3D 颗粒形态”“按地质学论文重写”“地质学图件审查”，优先读 `optional geology-q1-writing/SKILL.md` 及其三个 references；将其作为本 skill 的地质学专用证据、写作和图件模块。
+16. 如果用户说“地质学一区”“沉积学”“第四纪地质”“古环境重建”“物源分析”“石英颗粒微纹理”“粒度端元”“SEM/EDS”“μCT/3D 颗粒形态”“按地质学论文重写”“地质学图件审查”，如果已安装可选的 `geology-q1-writing` skill，读取其入口和相关参考资料；否则说明该模块不可用，并依据用户提供的资料独立处理。
 
 ## 参考文件路由
 
@@ -106,9 +106,9 @@ description: 科研导师 skill，覆盖工商管理/MBA/经管类大小论文�
 - `scripts/topic_preflight.py`：离线候选题预检脚本；不替代文献、数据、伦理和导师人工核验。
 - [references/25_论文润色修改_审稿意见回复_评审建议.md](references/25_论文润色修改_审稿意见回复_评审建议.md)：论文润色精修、修改稿说明、审稿意见逐条回复、rebuttal/response letter、模拟评审建议、100 分质量量表、跨学科审查、AI 使用披露、审稿保密、中稿概率和退修风险分析。
 - [references/27_生命科学机制图与GraphicalAbstract绘图规范.md](references/27_生命科学机制图与GraphicalAbstract绘图规范.md)：Nature/Cell/Science Translational Medicine 级 Graphical Abstract、Working Model、生命科学机制图、细胞-蛋白-通路-微环境层级、Illustrator/MCP 图层合同与可编辑矢量导出。
-- `optional geology-q1-writing/references\literature-derived-style.md`：从本地地质学文献归纳的语言、结构、摘要、讨论和版式规律。
-- `optional geology-q1-writing/references\writing-and-evidence.md`：地质学 source-to-sink 论证链、章节模板、统计和证据边界。
-- `optional geology-q1-writing/references\figure-and-table-style.md`：地图、剖面、SEM/EDS、粒度、PCA/聚类、3D/μCT 和多面板图规范。
+- 可选 skill `geology-q1-writing` 的 `references/literature-derived-style.md`：从本地地质学文献归纳的语言、结构、摘要、讨论和版式规律。
+- 可选 skill `geology-q1-writing` 的 `references/writing-and-evidence.md`：地质学 source-to-sink 论证链、章节模板、统计和证据边界。
+- 可选 skill `geology-q1-writing` 的 `references/figure-and-table-style.md`：地图、剖面、SEM/EDS、粒度、PCA/聚类、3D/μCT 和多面板图规范。
 
 排版、图表、公式和工程推理：
 
@@ -162,7 +162,7 @@ description: 科研导师 skill，覆盖工商管理/MBA/经管类大小论文�
 
 ## 地质学一区写作与证据模块
 
-当地质学、沉积学、第四纪、古环境、物源、颗粒形态、石英微纹理、粒度端元、SEM/EDS、μCT 或 3D 研究出现时，将 `geology-q1-writing` 作为本 skill 的专用模块。核心论证链为：
+当地质学、沉积学、第四纪、古环境、物源、颗粒形态、石英微纹理、粒度端元、SEM/EDS、μCT 或 3D 研究出现时，如果已安装 `geology-q1-writing`，可将其作为可选的专用模块。核心论证链为：
 
 `地质现象/争议 → 可观测代理 → 搬运/风化/沉积过程 → 统计或实验约束 → 物源/沉积环境/古环境解释 → 适用边界`
 
@@ -176,7 +176,7 @@ description: 科研导师 skill，覆盖工商管理/MBA/经管类大小论文�
 - 每张图只回答一个研究问题，并映射到正文中的一条结论；SEM/3D 图必须有比例尺、样品编号、统一倍率/色标和可复核图注；
 - 没有真实数据时标记 `synthetic/demo/illustrative`，不得把示意图或合成结果写成实测证据。
 
-地质学稿件的默认文章骨架为：研究区与问题 → 代理和方法 → 结果（观察与统计） → 过程讨论（source-to-sink） → 多代理整合 → 结论与边界。需要详细模板时读取上述三个 `geology-q1-writing` references，不在本 skill 中复制长文本。
+地质学稿件的默认文章骨架为：研究区与问题 → 代理和方法 → 结果（观察与统计） → 过程讨论（source-to-sink） → 多代理整合 → 结论与边界。需要详细模板且已安装该可选 skill 时读取其相关 references；否则使用可获取的证据并说明限制。
 
 ## 科研绘图能力边界与防冲突
 
@@ -207,7 +207,7 @@ python scripts/figure_package_scaffold.py --output-dir outputs --name my_figure_
 - `multi-panel`：材料、催化、环境、生物等多面板总图。
 - `graphical-abstract`：生命科学机制图、Graphical Abstract、Working Model、细胞-蛋白-通路-微环境图。
 - `top-journal`：期刊级统计图、多面板科研图、顶刊论文图结构复现模板。
-- `visio`：Visio `.vsdx` 工程系统图、控制框图、拓扑图、流程图的原生编辑、检查和导出模板。
+Visio `.vsdx` 编辑参见相关参考文件；该 scaffold 脚本不支持 `--type visio`。
 
 工程包必须至少包含：
 

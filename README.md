@@ -40,19 +40,14 @@ These posters combine illustrations and project-reported results; they are prese
 | [![Finance reproduction poster](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![Biomedical engineering poster](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
 | [Finance report](showcase/finance/report.pdf) | [Biomedical engineering report](showcase/biomedical-engineering/report.pdf) |
 
-### More engineering and medical examples
+### Neuroscience and cognitive science
 
-| Integrated circuits: gain comparison | Electrical engineering: microgrid |
+| Neuroscience: single-cell analysis | Cognitive science: art and perception |
 | --- | --- |
-| [![Published and conditional simulation gain comparison](showcase/media/circuit-gain-comparison.png)](showcase/integrated-circuits/report.pdf) | [![Microgrid topology diagram](showcase/media/microgrid-diagram.png)](showcase/electrical-engineering/report.pdf) |
-| Published figure above, local conditional simulation below; the assumptions and results differ. [Read the report](showcase/integrated-circuits/report.pdf). | Project-supplied topology diagram for a conditional microgrid simulation. [Read the report](showcase/electrical-engineering/report.pdf). |
+| [![Neuroscience case-study cover](showcase/media/neuroscience-poster.png)](showcase/media/neuroscience-poster.png) | [![Cognitive science case-study cover](showcase/media/cognitive-science-poster.png)](showcase/media/cognitive-science-poster.png) |
+| Project-supplied overview of source-data redraw and exploratory partial cohort reanalysis; see the stated scope in the poster. | Project-supplied overview of three paper-based behavioral and EEG/ERP examples; see the stated scope in the poster. |
 
-| Computer science: time-series forecasts | Clinical research: mortality analysis |
-| --- | --- |
-| [![Actual values and time-series predictions](showcase/media/forecast-samples.png)](showcase/computer-science/report.pdf) | [![Published and project-calculated clinical comparison](showcase/media/clinical-comparison.png)](showcase/clinical-medicine/report.pdf) |
-| Example predictions compared with observed values. [Read the report](showcase/computer-science/report.pdf). | Published panel above and project calculation below. The calculation uses conditional assumptions and differs from the published result. [Read the report](showcase/clinical-medicine/report.pdf). |
-
-The clinical comparison includes a published figure from Ma et al., *JAMA Internal Medicine* (2024), © American Medical Association, alongside project-calculated results; see the report for attribution, methods and limitations. Demonstration figures can have third-party terms, as explained in the [material notes](showcase/#material-and-licensing-notes--素材与许可).
+These covers are project-supplied presentation materials, not independent benchmarks; the underlying case reports and code for these two posters are not included in this repository. Third-party content retains its own terms; see the [material notes](showcase/#material-and-licensing-notes--素材与许可).
 
 ### All fields and examples
 

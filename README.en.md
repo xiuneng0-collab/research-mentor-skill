@@ -8,7 +8,7 @@ Plan studies, check research evidence, document simulation and reproduction work
 
 This repository is a **Public Preview** with selected workflows, scripts, and case studies. It is an agent skill, not a standalone solver. The core instructions and most references are in Chinese; English-language performance has not been systematically evaluated.
 
-[Quick Start](#quick-start) · [Featured Case](#featured-case-aeroshock) · [Example Outputs](#example-outputs) · [Public Preview](#public-preview-and-full-workflow) · [Explore a Case](#explore-the-showcase) · [Bilibili Videos](https://space.bilibili.com/3707045870045338/upload/video) · [中文说明](README.md)
+[Quick Start](#quick-start) · [Featured Case](#featured-case-aeroshock) · [Example Outputs](#example-outputs) · [Public Preview](#public-preview-and-full-workflow) · [Explore a Case](#explore-the-showcase) · [Project Website](https://xiuneng0-collab.github.io/research-mentor-skill/) · [Bilibili Videos](https://space.bilibili.com/3707045870045338/upload/video) · [中文说明](README.md)
 
 ▶ **[Watch our research demonstrations on Bilibili](https://space.bilibili.com/3707045870045338/upload/video)** — visit our video channel for Chinese-language demonstrations and research walkthroughs.
 

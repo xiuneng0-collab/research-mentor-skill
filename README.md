@@ -8,7 +8,7 @@
 
 本仓库是 **Public Preview（公开预览版）**，包含部分工作流、脚本和案例。它是一项 agent skill，本身不是独立求解器。核心指令和大部分参考资料为中文；英文任务表现尚未系统评估。
 
-[快速开始](#快速开始) · [重点案例](#重点案例aeroshock) · [产物示例](#产物示例) · [公开预览版](#公开预览版与完整工作流) · [浏览案例](#浏览案例展厅) · [B 站视频](https://space.bilibili.com/3707045870045338/upload/video) · [English](README.en.md)
+[快速开始](#快速开始) · [重点案例](#重点案例aeroshock) · [产物示例](#产物示例) · [公开预览版](#公开预览版与完整工作流) · [浏览案例](#浏览案例展厅) · [项目官网](https://xiuneng0-collab.github.io/research-mentor-skill/) · [B 站视频](https://space.bilibili.com/3707045870045338/upload/video) · [English](README.en.md)
 
 ▶ **[观看我们的 B 站科研演示视频](https://space.bilibili.com/3707045870045338/upload/video)** — 点击进入视频主页，查看科研助手演示和研究流程讲解。
 

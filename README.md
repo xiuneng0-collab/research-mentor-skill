@@ -14,13 +14,31 @@ A research assistant skill for study planning, evidence review, manuscript revis
 
 The core instructions and most references are currently in Chinese. English-language performance has not been systematically evaluated.
 
-## Try locally
+## Install and try
 
-Copy the complete [`research-mentor`](research-mentor/) folder (or extract [the preview ZIP](research-mentor-skill-preview.zip)) into your agent's configured skills directory and refresh discovery according to your client. Keep `SKILL.md`, `references`, and `scripts` together. Exact installation paths and client compatibility have not yet been verified. Review instructions and scripts before use.
+1. Review the [skill instructions](research-mentor/SKILL.md) and accompanying scripts. Download this repository or the [preview ZIP](research-mentor-skill-preview.zip).
+2. Copy the complete `research-mentor` directory into the skills directory for your client. Documented project-level locations are `.agents/skills/` for Codex and `.claude/skills/` for Claude Code. Start a new session after installation. See the [OpenAI installation reference](https://developers.openai.com/api/reference/cli) and [Claude Code skills documentation](https://code.claude.com/docs/en/skills) for client-specific instructions.
+3. Ask for the skill by name or describe a suitable task. Keep `SKILL.md`, `references/`, and `scripts/` together. These installation instructions do not mean every client or workflow has been tested.
 
-Example: “Review this study plan. Identify its main claim, assumptions, missing evidence, and the next validation steps. Separate supported conclusions from hypotheses.”
+### Example prompts
 
-Some workflows require Python, third-party software, or optional external skills. The geology-specific module refers to a separate skill not included here. Figure scaffold commands are relative to the skill directory.
+**Plan a study**
+
+> Use Research Mentor to review this study plan: [paste question, methods and constraints]. Identify the claim, assumptions, feasible comparisons, missing evidence, and three next validation steps. Separate what is known from what requires checking.
+
+**Respond to reviewers**
+
+> Use Research Mentor to draft a point-by-point response to these reviewer comments: [paste comments and relevant manuscript excerpts]. For each point, identify the proposed response, manuscript change, and any evidence the authors still need to provide. Do not invent analyses or citations.
+
+**Prepare a reproducible figure**
+
+> Use Research Mentor to plan a figure package for these data: [describe data and desired figure]. Include a data dictionary, plotting script, assumptions and checks. If example data are needed, label them synthetic.
+
+These are starter prompts, not benchmark results. Outputs depend on the model, supplied material, available tools, and researcher review.
+
+## Dependencies and scope
+
+The core skill is text plus references; optional scripts and advanced workflows may require Python, plotting packages, or other software. Check the script and its documentation before running. The geology-specific module refers to a separate skill not included here. Figure scaffold commands are relative to the skill directory. The core instructions and most references are currently in Chinese; English-language performance has not been systematically evaluated.
 
 ## Research integrity
 

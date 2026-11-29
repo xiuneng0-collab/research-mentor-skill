@@ -18,6 +18,7 @@
 - [B 站视频演示](#b-站视频演示) · [抖音账号](#抖音账号)
 - [重点案例：AeroShock](#重点案例aeroshock) · [产物示例](#产物示例)
 - [公开预览版与完整工作流](#公开预览版与完整工作流)
+- [学科与软件](#学科与软件)
 - [浏览案例展厅](#浏览案例展厅) · [全部学科与案例](#全部学科与案例)
 - [视频与联系方式](#视频与联系方式) · [许可与来源](#许可与来源) · [English](README.en.md)
 
@@ -77,6 +78,30 @@
 | 完整工作流 | 独立完整版的能力范围及新增能力的成果证据**待维护者确认**；本表暂不宣称未经确认的完整版能力。 |
 
 地质学路线引用的独立 Skill 不在本仓库中；图件脚手架命令以 Skill 目录为相对路径。研究者需核查来源、计算、授权与结论，合成数据应明确标注。结果受模型、输入、可用工具和人工审查影响。
+
+## 学科与软件
+
+科研导师是工作流指令，**不是内置这些软件的独立平台**。它可以协助梳理模型与数据、编写或检查脚本、规划仿真、解释输出并组织验证记录；实际运行取决于客户端能否访问软件、命令行、接口或桌面环境，也取决于版本、许可证和硬件。下面的“案例材料”表示仓库报告或演示提及的工具，不代表所有版本都已验证或已实现自动控制。
+
+| 学科与任务 | 可考虑的软件及用途 | 现有案例与边界 |
+| --- | --- | --- |
+| 航空航天与压缩流 | **OpenFOAM**：流动求解；**ParaView**：流场可视化；**Python**：数据处理与核验；**ExactPack**：解析基准。 | [航空航天报告](showcase/aerospace/report.pdf)记录 OpenFOAM v2512 原生运行和 ParaView 后处理；NASA 定量对照仍需复核。报告中的 ANSYS 许可检查未通过，不能视为已完成 ANSYS 仿真。 |
+| 流体力学与液滴 | **Basilisk**：流体数值模拟；**MATLAB / Python**：模型计算、对照和绘图。 | [液滴案例报告](showcase/fluid-mechanics/report.pdf)提供模型、图件对照和复现范围；是否能运行取决于环境和输入。 |
+| 机械与计算力学 | **Python**：振动数据处理、机器学习及图表；需要时结合相应求解器与前后处理工具。 | [轴承故障诊断报告](showcase/mechanical/report.pdf)为部分复现，包含数据划分和实验完成度限制；不能据此声称已完成机械动力学建模。 |
+| 控制工程 | **MATLAB / Simulink**：控制模型与动态系统仿真；**Python**：数值计算与可视化；**Visio**：控制框图。 | [控制案例材料包](showcase/control/reference-guided-package.zip)提供参考图引导的重建与审计文件；MATLAB / Simulink 在此行为常用选择，不代表该案例使用了它们。 |
+| 电气与能源系统 | **MATLAB / Simulink**：微电网与电力电子模型；**Visio**：系统拓扑；**Python**：结果处理。 | [电气工程报告](showcase/electrical-engineering/report.pdf)记录条件性微电网仿真，具体版本、参数和结果以报告为准。 |
+| 集成电路与 EDA | **ngspice**：电路仿真；**Python**：参数处理与结果对照；**Visio**：电路拓扑重绘。 | [集成电路报告](showcase/integrated-circuits/report.pdf)包含条件仿真与图形对照，参数及结果和原文存在差异。 |
+| 电子科学与类脑计算 | **LTspice**：电路仿真；**Python**：数据处理、波形对照与图表。 | [电子科学报告](showcase/electronics/report.pdf)记录电路复跑与条件模型；材料中仍有假设，独立器件实测待开展。 |
+| 通信与测绘 | **Python**：轨迹、数据处理和绘图；**Visio**：系统结构图；空间数据任务可按需选用 GIS 工具。 | [通信报告](showcase/communications/report.pdf)与[测绘材料包](showcase/surveying/comparison-package.zip)展示图形对照；Python 和 GIS 在此为可考虑的选择，并非全部已验证的软件接口。 |
+| 计算机与人工智能 | **Python**：模型训练、数据处理和结果评估；相应深度学习框架按论文代码和环境选择。 | [SparseTSF 案例报告](showcase/computer-science/report.pdf)记录时间序列预测对照；框架、硬件和运行环境应按项目实际核对。 |
+| 遥感与环境 | **ArcGIS Pro**：空间处理、分析与制图；**Python**：指标计算和数据分析。 | [城市降温报告](showcase/remote-sensing/report.pdf)基于作者预处理数据；不等于重新执行全部原始遥感影像获取与预处理。 |
+| 生物医学工程 | **Python**：质谱数据处理与图表；**DIA-NN**：相关质谱数据提取流程。 | [OxoScan-MS 报告](showcase/biomedical-engineering/report.pdf)基于公开提取矩阵及导出数据计算；报告提及 DIA-NN，不能据此推断已从原始采集文件重新运行全部流程。 |
+| 临床医学与公共卫生 | **R / Python**：统计分析、建模和绘图；具体方法应根据数据、方案和研究规范选择。 | [临床研究报告](showcase/clinical-medicine/report.pdf)为公开数据条件性分析，存在模型与数据局限；软件在此为常用选择，不代表已验证临床用途。 |
+| 金融与经济 | **Stata / Python**：实验数据处理、统计复算和图形对照。 | [金融报告](showcase/finance/report.pdf)记录基于作者数据的检验与计算；以报告内覆盖范围为准。 |
+| 化学与材料 | **Python / R**：公开数据处理、数值模型和统计绘图；实验软件和仪器按具体实验选择。 | [化学案例报告](showcase/chemistry/report.pdf)基于公开数据和代码进行计算对照，未重新开展湿实验；上述软件为可考虑的通用工具。 |
+| 论文与科研图件 | **Word / LaTeX**：稿件与排版；**Python**：数据图表；**Visio**：可编辑工程框图。 | [Skill 指令](research-mentor/SKILL.md)包含论文修改、图件和 Visio 工作流；[Visio 示例](showcase/visio/editable-diagrams.vsdx)为原生文件。实际编辑与导出需要对应软件或可用接口。 |
+
+**使用时请提供**学科和研究目标、操作系统、软件名称与版本、可用许可证、输入文件及期望产物。对于商业软件、GPU 计算或受限数据，还需具备相应访问条件；成功生成图形或运行脚本不等于验证了科研结论。
 
 ## 浏览案例展厅
 

@@ -18,6 +18,7 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 - [Bilibili videos](#video-demonstrations-on-bilibili) · [Douyin account](#douyin-account)
 - [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
 - [Public Preview and full workflow](#public-preview-and-full-workflow)
+- [Disciplines and software](#disciplines-and-software)
 - [Explore the showcase](#explore-the-showcase) · [All fields and examples](#all-fields-and-examples)
 - [Videos and contact](#videos-and-contact) · [License and attribution](#license-and-attribution) · [中文说明](README.md)
 
@@ -77,6 +78,30 @@ The report distinguishes the Mach 5.93 case from the separate Mach 4 return-caps
 | Full workflow | A separate full-version scope and evidence of additional capabilities are **awaiting maintainer confirmation**. No unverified full-version capabilities are claimed here. |
 
 The optional geology route refers to a separate skill not included in this repository. Figure scaffold commands are relative to the skill directory. Researchers must check source attribution, calculations, permissions and conclusions, and label synthetic data. Results depend on the host model, inputs, available tools and human review.
+
+## Disciplines and software
+
+Research Mentor provides workflow instructions; it **does not bundle these applications or act as a standalone solver**. It can help organize models and data, prepare or review scripts, plan simulations, interpret outputs and document checks. Execution depends on the client having the necessary software, command-line access, interfaces or desktop environment, as well as compatible versions, licenses and hardware. A tool mentioned in a case is not a claim of universal compatibility or automatic control.
+
+| Discipline and task | Software to consider and its role | Case evidence and scope |
+| --- | --- | --- |
+| Aerospace and compressible flow | **OpenFOAM** for flow solving; **ParaView** for field visualization; **Python** for analysis; **ExactPack** for analytical benchmarks. | The [aerospace report](showcase/aerospace/report.pdf) records an OpenFOAM v2512 run and ParaView post-processing; quantitative NASA comparison remains under review. The reported ANSYS license check failed, so it is not evidence of a completed ANSYS simulation. |
+| Fluid mechanics and droplets | **Basilisk** for fluid simulation; **MATLAB / Python** for model calculations, comparison and plotting. | See the [droplet report](showcase/fluid-mechanics/report.pdf) for model comparisons and scope. Running a case requires its own environment and inputs. |
+| Mechanical and computational mechanics | **Python** for vibration data, machine learning and plots; appropriate solvers and post-processors as needed. | The [bearing diagnosis report](showcase/mechanical/report.pdf) is a partial reproduction with split and completion limitations; it does not establish a mechanical dynamics model. |
+| Control engineering | **MATLAB / Simulink** for control and dynamic-system modeling; **Python** for numerical work; **Visio** for block diagrams. | The [control package](showcase/control/reference-guided-package.zip) contains reference-guided reconstruction and audit artifacts. MATLAB / Simulink are common options here, not a claim that this case used them. |
+| Electrical and energy systems | **MATLAB / Simulink** for microgrid and power-electronics models; **Visio** for topology; **Python** for results. | The [electrical engineering report](showcase/electrical-engineering/report.pdf) documents a conditional microgrid simulation; consult it for versions and assumptions. |
+| Integrated circuits and EDA | **ngspice** for circuit simulation; **Python** for parameter and result comparisons; **Visio** for topology redraws. | The [integrated-circuits report](showcase/integrated-circuits/report.pdf) documents conditional simulations and figure comparisons; parameters and results differ from the paper. |
+| Electronics and neuromorphic computing | **LTspice** for circuits; **Python** for data, waveform comparison and plotting. | The [electronics report](showcase/electronics/report.pdf) describes circuit reruns and conditional models; assumptions remain and independent device testing is pending. |
+| Communications and surveying | **Python** for trajectories, data and plots; **Visio** for system diagrams; GIS tools when spatial data require them. | The [communications report](showcase/communications/report.pdf) and [surveying package](showcase/surveying/comparison-package.zip) provide comparisons; Python and GIS are options, not evidence that every interface was tested. |
+| Computer science and AI | **Python** for training, analysis and evaluation; choose a deep-learning framework according to the source code and environment. | The [SparseTSF report](showcase/computer-science/report.pdf) documents time-series comparisons; check the actual framework, hardware and environment. |
+| Remote sensing and environment | **ArcGIS Pro** for spatial processing and mapping; **Python** for metrics and data analysis. | The [urban cooling report](showcase/remote-sensing/report.pdf) uses author-preprocessed data; it does not rerun the entire raw-imagery acquisition and preprocessing workflow. |
+| Biomedical engineering | **Python** for mass-spectrometry data and plots; **DIA-NN** for relevant mass-spectrometry extraction workflows. | The [OxoScan-MS report](showcase/biomedical-engineering/report.pdf) computes from public extracted matrices and exports; mention of DIA-NN does not establish an end-to-end rerun from raw acquisitions. |
+| Clinical and public-health research | **R / Python** for statistical analysis, modeling and plots, selected for the data and study protocol. | The [clinical report](showcase/clinical-medicine/report.pdf) is a conditional public-data analysis with data and modeling limits. These are common options, not validated clinical use. |
+| Finance and economics | **Stata / Python** for experimental data, statistical checks and figures. | The [finance report](showcase/finance/report.pdf) documents calculations from author-supplied data; see its stated coverage. |
+| Chemistry and materials | **Python / R** for public data, numerical modeling and statistical plots; choose laboratory tools for the actual experiment. | The [chemistry report](showcase/chemistry/report.pdf) compares calculations based on public data and code, without repeating the wet-lab experiment. These are general options. |
+| Manuscripts and figures | **Word / LaTeX** for manuscripts and layout; **Python** for data figures; **Visio** for editable engineering diagrams. | The [skill instructions](research-mentor/SKILL.md) describe revision, figure and Visio workflows; the [Visio example](showcase/visio/editable-diagrams.vsdx) is a native file. Editing and export require suitable software or interfaces. |
+
+For a specific task, provide the discipline, research objective, operating system, software and version, available license, inputs and expected outputs. Commercial software, GPU workloads and restricted datasets also require appropriate access. Producing a figure or running a script does not by itself validate a scientific conclusion.
 
 ## Explore the Showcase
 

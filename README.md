@@ -6,6 +6,30 @@ A research assistant skill for study planning, evidence review, manuscript revis
 
 > Preview release: compatibility and case-study evidence are under review.
 
+## See the research workflow in action
+
+Research Mentor supports an AI-assisted workflow from **research questions and evidence review → study design → modeling and computation → verification → figures and manuscript revision**. Advanced simulations use external solvers and visualization tools; the skill itself is not a solver. Researchers remain responsible for checking results.
+
+### Simulation demonstrations
+
+The animations below come from project-supplied AeroShock videos. They show two views of a compressible-flow simulation, rather than independent benchmarks of the skill.
+
+| Mach 5.93: pressure, density and temperature | Wake: pressure, temperature and velocity |
+| --- | --- |
+| ![Animated pressure, density and temperature fields around a body](showcase/media/aeroshock-fields.gif) | ![Animated wake visualization showing pressure and velocity](showcase/media/aeroshock-wake.gif) |
+| [Watch the original MP4](showcase/media/aeroshock-fields.mp4) | [Watch the original MP4](showcase/media/aeroshock-wake.mp4) |
+
+The source video identifies OpenFOAM and ParaView. These are numerical visualizations; a successful run or visual agreement does not establish experimental validation or mesh convergence. The project reports indicate that some convergence and independent validation work remains, and the quantitative NASA comparison requires review. See the [aerospace report](showcase/aerospace/report.pdf) for scope and limitations.
+
+### More examples
+
+| Multiphysics modeling | Urban green-space cooling |
+| --- | --- |
+| [![Project poster illustrating multiphysics workflows](showcase/media/multiphysics-poster.png)](showcase/media/multiphysics-poster.png) | [![Project poster illustrating an urban cooling study](showcase/media/urban-cooling-poster.png)](showcase/media/urban-cooling-poster.png) |
+| Project-supplied overview of fluid flow, heat transfer, structural stress and combustion. | Project-supplied overview based on preprocessed published data; see the [remote-sensing report](showcase/remote-sensing/report.pdf). |
+
+These posters combine illustrations and project-reported results; they are presentation materials, not independent validation. Explore the [full cross-disciplinary showcase](showcase/) for all available fields, reports, and licensing notes.
+
 ## What it helps with
 
 - **Research design:** clarify questions, assumptions, evidence requirements, and feasibility risks.

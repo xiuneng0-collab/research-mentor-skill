@@ -1,5 +1,7 @@
 # Research Mentor
 
+![Research Mentor / 科研导师 — research workflow cover](showcase/media/research-mentor-cover.png)
+
 **An AI research workflow for engineering and applied science.**
 
 Plan studies, check research evidence, document simulation and reproduction workflows, and turn results into figures and manuscript revisions.

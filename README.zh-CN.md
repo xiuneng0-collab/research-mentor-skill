@@ -43,11 +43,10 @@
 | [![脑启发计算案例封面](showcase/media/neuromorphic-poster.png)](showcase/electronics/report.pdf) | [![集成电路与 EDA 案例封面](showcase/media/integrated-circuits-poster.png)](showcase/integrated-circuits/report.pdf) |
 | 作者数据重绘、电路复跑与条件模型；[查看报告](showcase/electronics/report.pdf)。 | 电路重绘与条件仿真；参数和结果与原文存在差异。[查看报告](showcase/integrated-circuits/report.pdf)。 |
 
-**计算机：SparseTSF 时间序列预测**
-
-[<img src="showcase/media/sparsetsf-poster.png" width="400" alt="SparseTSF 时间序列预测案例封面">](showcase/computer-science/report.pdf)
-
-项目提供的案例概览，具体方法和范围见[报告](showcase/computer-science/report.pdf)。
+| 计算机：SparseTSF 时间序列预测 | 控制工程：分布式模型预测控制 |
+| --- | --- |
+| [![SparseTSF 时间序列预测案例封面](showcase/media/sparsetsf-poster.png)](showcase/computer-science/report.pdf) | [![分布式模型预测控制案例封面](showcase/media/control-poster.png)](showcase/control/reference-guided-package.zip) |
+| 项目提供的案例概览，具体方法和范围见[报告](showcase/computer-science/report.pdf)。 | 参考图引导的条件模型，原始动力学及部分参数尚未取得。[查看案例材料](showcase/control/reference-guided-package.zip)。 |
 
 ### 神经科学与认知科学案例封面
 

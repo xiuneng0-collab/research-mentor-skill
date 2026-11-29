@@ -47,11 +47,10 @@ These posters combine illustrations and project-reported results; they are prese
 | [![Neuromorphic computing case-study cover](showcase/media/neuromorphic-poster.png)](showcase/electronics/report.pdf) | [![Integrated circuits and EDA case-study cover](showcase/media/integrated-circuits-poster.png)](showcase/integrated-circuits/report.pdf) |
 | Author-data redraws, circuit reruns and conditional models; [read the report](showcase/electronics/report.pdf). | Circuit redraw and conditional simulations; parameters and results differ from the paper. [Read the report](showcase/integrated-circuits/report.pdf). |
 
-**Computer science: SparseTSF time-series forecasting**
-
-[<img src="showcase/media/sparsetsf-poster.png" width="400" alt="SparseTSF time-series forecasting case-study cover">](showcase/computer-science/report.pdf)
-
-Project-supplied case overview; see the [report](showcase/computer-science/report.pdf) for methods and scope.
+| Computer science: SparseTSF forecasting | Control engineering: distributed predictive control |
+| --- | --- |
+| [![SparseTSF time-series forecasting case-study cover](showcase/media/sparsetsf-poster.png)](showcase/computer-science/report.pdf) | [![Distributed predictive control case-study cover](showcase/media/control-poster.png)](showcase/control/reference-guided-package.zip) |
+| Project-supplied overview; [read the report](showcase/computer-science/report.pdf) for methods and scope. | Reference-guided conditional model; original dynamics and some parameters were unavailable. [View the case package](showcase/control/reference-guided-package.zip). |
 
 ### Neuroscience and cognitive science
 

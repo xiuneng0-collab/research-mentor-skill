@@ -36,6 +36,20 @@
 | [![金融论文复现海报](showcase/media/finance-poster.png)](showcase/finance/report.pdf) | [![生物医学工程案例海报](showcase/media/biomedical-poster.png)](showcase/biomedical-engineering/report.pdf) |
 | [查看金融学报告](showcase/finance/report.pdf) | [查看生物医学工程报告](showcase/biomedical-engineering/report.pdf) |
 
+### 更多工科与医学案例
+
+| 集成电路：增益对照 | 电气工程：微电网 |
+| --- | --- |
+| [![原文和条件仿真的增益对照](showcase/media/circuit-gain-comparison.png)](showcase/integrated-circuits/report.pdf) | [![微电网拓扑示意图](showcase/media/microgrid-diagram.png)](showcase/electrical-engineering/report.pdf) |
+| 上方为原文图，下方为本机条件仿真；假设和结果存在差异。[查看报告](showcase/integrated-circuits/report.pdf)。 | 项目提供的微电网拓扑图，对应条件仿真案例。[查看报告](showcase/electrical-engineering/report.pdf)。 |
+
+| 计算机：时间序列预测 | 临床研究：死亡率分析 |
+| --- | --- |
+| [![观测值和时间序列预测对照](showcase/media/forecast-samples.png)](showcase/computer-science/report.pdf) | [![论文原图和项目计算结果对照](showcase/media/clinical-comparison.png)](showcase/clinical-medicine/report.pdf) |
+| 预测结果与观测值的示例对照。[查看报告](showcase/computer-science/report.pdf)。 | 上方为原文面板，下方为项目计算；计算使用条件性假设，与原文结果存在差异。[查看报告](showcase/clinical-medicine/report.pdf)。 |
+
+临床对照包含 Ma 等发表于 *JAMA Internal Medicine*（2024）的原文图，版权归 American Medical Association 所有；下方面板为项目计算。方法、来源与局限详见报告，第三方素材条款见[素材说明](showcase/#material-and-licensing-notes--素材与许可)。
+
 ### 全部学科与案例
 
 | 学科 | 案例与素材 |

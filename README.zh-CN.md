@@ -1,6 +1,6 @@
 # 科研导师 Research Mentor
 
-![Research Mentor / 科研导师 — research workflow cover](showcase/media/research-mentor-cover-v2.png)
+![Research Mentor / 科研导师 — research workflow cover](showcase/media/research-mentor-cover-v3.png)
 
 **面向工程与应用科学的 AI 辅助科研工作流。**
 

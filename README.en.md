@@ -19,7 +19,7 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 - [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
 - [Public Preview and full workflow](#public-preview-and-full-workflow)
 - [Disciplines and software](#disciplines-and-software)
-- [Explore the showcase](#explore-the-showcase) · [All fields and examples](#all-fields-and-examples)
+- [Bioinformatics figure gallery](#bioinformatics-figure-gallery) · [Explore the showcase](#explore-the-showcase) · [All fields and examples](#all-fields-and-examples)
 - [Videos and contact](#videos-and-contact) · [License and attribution](#license-and-attribution) · [中文说明](README.md)
 
 ## Quick Start
@@ -102,6 +102,10 @@ Research Mentor provides workflow instructions; it **does not bundle these appli
 | Manuscripts and figures | **Word / LaTeX** for manuscripts and layout; **Python** for data figures; **Visio** for editable engineering diagrams. | The [skill instructions](research-mentor/SKILL.md) describe revision, figure and Visio workflows; the [Visio example](showcase/visio/editable-diagrams.vsdx) is a native file. Editing and export require suitable software or interfaces. |
 
 For a specific task, provide the discipline, research objective, operating system, software and version, available license, inputs and expected outputs. Commercial software, GPU workloads and restricted datasets also require appropriate access. Producing a figure or running a script does not by itself validate a scientific conclusion.
+
+## Bioinformatics figure gallery
+
+Explore [30 project-supplied figures](showcase/bioinformatics/) covering bulk RNA, single-cell and spatial transcriptomics, cell communication, virtual perturbation, and Mendelian randomization. The [Chinese homepage](README.md#生信图件与论文复现) displays the figures directly. These include redraws, conditional recalculations and exploratory analyses—not independently validated full reproductions or Nature-endorsed figures. The remaining NHANES and SEQUOIA figures await permission review for public display.
 
 ## Explore the Showcase
 

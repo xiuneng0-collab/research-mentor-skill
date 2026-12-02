@@ -19,7 +19,7 @@
 - [重点案例：AeroShock](#重点案例aeroshock) · [产物示例](#产物示例)
 - [公开预览版与完整工作流](#公开预览版与完整工作流)
 - [学科与软件](#学科与软件)
-- [浏览案例展厅](#浏览案例展厅) · [全部学科与案例](#全部学科与案例)
+- [生信图件与论文复现](#生信图件与论文复现) · [浏览案例展厅](#浏览案例展厅) · [全部学科与案例](#全部学科与案例)
 - [视频与联系方式](#视频与联系方式) · [许可与来源](#许可与来源) · [English](README.en.md)
 
 ## 快速开始
@@ -102,6 +102,137 @@
 | 论文与科研图件 | **Word / LaTeX**：稿件与排版；**Python**：数据图表；**Visio**：可编辑工程框图。 | [Skill 指令](research-mentor/SKILL.md)包含论文修改、图件和 Visio 工作流；[Visio 示例](showcase/visio/editable-diagrams.vsdx)为原生文件。实际编辑与导出需要对应软件或可用接口。 |
 
 **使用时请提供**学科和研究目标、操作系统、软件名称与版本、可用许可证、输入文件及期望产物。对于商业软件、GPU 计算或受限数据，还需具备相应访问条件；成功生成图形或运行脚本不等于验证了科研结论。
+
+## 生信图件与论文复现
+
+涵盖 Bulk RNA、单细胞与空间组学、细胞通讯、虚拟敲除和孟德尔随机化等方向。以下 **30 张**是项目提供的图件展示；图形参考科研论文排版，并不代表 Nature 官方认证或完整论文复现。其余 12 张 NHANES 与 SEQUOIA 图件的公开展示授权仍在核查。
+
+数据和证据层级包括作者结果重绘、条件性重算及探索性分析。细胞通讯和虚拟敲除图为模型推断，不等于实验验证；分类与关联图不可直接用于临床。具体数据、论文来源和方法限制见[图件来源与说明](showcase/bioinformatics/)；科研人员需独立核查。点击下方类别可展开原始图件。
+
+| 结核差异表达 | 皮肤单细胞 UMAP |
+| --- | --- |
+| ![结核差异表达火山图](showcase/bioinformatics/fig-02.png) | ![皮肤单细胞 UMAP 与聚类图](showcase/bioinformatics/fig-42.png) |
+| 两种模型下的差异表达比较。 | 已有标签与条件性重聚类，非完整皮肤图谱。 |
+
+| 细胞通讯网络 | 虚拟敲除与敏感性 |
+| --- | --- |
+| ![皮肤细胞通讯完整环形网络图](showcase/bioinformatics/fig-14.png) | ![TNIK 虚拟敲除多面板图](showcase/bioinformatics/fig-01.png) |
+| 细胞群之间的模型推断通讯。 | 外部网络、扰动排名与随机种子敏感性。 |
+
+<details>
+
+<summary><strong>Bulk RNA 差异表达（7 张）</strong></summary>
+
+| **图 02：结核差异表达火山图（视觉升级）** | **图 34：结核论文 Fig. 2b 结果复算图** |
+| --- | --- |
+| ![图 02：结核差异表达火山图（视觉升级）](showcase/bioinformatics/fig-02.png) | ![图 34：结核论文 Fig. 2b 结果复算图](showcase/bioinformatics/fig-34.png) |
+| 比较两个差异分析模型的基因效应和显著性。 | 基于作者公开数据重算 DESeq2 结果并绘图。 |
+
+| **图 35：结核差异表达火山图：模型比较** | **图 33：结核患者留一分类探索图** |
+| --- | --- |
+| ![图 35：结核差异表达火山图：模型比较](showcase/bioinformatics/fig-35.png) | ![图 33：结核患者留一分类探索图](showcase/bioinformatics/fig-33.png) |
+| 比较未配对和患者调整模型的差异表达。 | 患者留一的新分析，未外部验证，不是临床诊断模型。 |
+
+| **图 05：ALS 显著差异基因火山图** | **图 07：ALS 外部队列条件分析火山图** |
+| --- | --- |
+| ![图 05：ALS 显著差异基因火山图](showcase/bioinformatics/fig-05.png) | ![图 07：ALS 外部队列条件分析火山图](showcase/bioinformatics/fig-07.png) |
+| 基于已提供结果表重绘显著基因，具体筛选范围见项目说明。 | 对公开外部数据做条件性差异分析，未运行作者训练模型。 |
+
+| **图 06：ALS 分类模型 AUC 汇总** |  |
+| --- | --- |
+| ![图 06：ALS 分类模型 AUC 汇总](showcase/bioinformatics/fig-06.png) |  |
+| 汇总可获得的作者结果，不等于模型重新训练。 |  |
+
+</details>
+
+<details>
+
+<summary><strong>单细胞与空间定位（7 张）</strong></summary>
+
+| **图 42：皮肤单细胞 UMAP 与聚类图** | **图 04：皮肤单细胞 UMAP（视觉升级）** |
+| --- | --- |
+| ![图 42：皮肤单细胞 UMAP 与聚类图](showcase/bioinformatics/fig-42.png) | ![图 04：皮肤单细胞 UMAP（视觉升级）](showcase/bioinformatics/fig-04.png) |
+| 已有标签与条件性重聚类的同一 UMAP；非完整皮肤图谱。 | 用作者已有标签展示条件性计算的单细胞降维结果。 |
+
+| **图 41：皮肤细胞标记基因的患者级表达图** | **图 26：三平台 t-SNE 坐标重算比较** |
+| --- | --- |
+| ![图 41：皮肤细胞标记基因的患者级表达图](showcase/bioinformatics/fig-41.png) | ![图 26：三平台 t-SNE 坐标重算比较](showcase/bioinformatics/fig-26.png) |
+| 每条线连接同一患者，按基因分别使用纵轴范围。 | 从作者提供的 PCA 坐标重新计算 t-SNE。 |
+
+| **图 25：scDEED 图 10 十二面板重绘** | **图 10：脑组织空间点位与组织切片叠加** |
+| --- | --- |
+| ![图 25：scDEED 图 10 十二面板重绘](showcase/bioinformatics/fig-25.png) | ![图 10：脑组织空间点位与组织切片叠加](showcase/bioinformatics/fig-10.png) |
+| 使用作者公开坐标和标签重绘；图上 ARI 为论文值。 | 空间点位和已有注释叠加在组织图像上。 |
+
+| **图 11：脑组织空间转录组点位图** |  |
+| --- | --- |
+| ![图 11：脑组织空间转录组点位图](showcase/bioinformatics/fig-11.png) |  |
+| 展示各空间点位及已有类别标签。 |  |
+
+</details>
+
+<details>
+
+<summary><strong>细胞通讯与蛋白网络（7 张）</strong></summary>
+
+| **图 14：皮肤细胞通讯完整环形网络图（新版）** | **图 12：皮肤细胞通讯环形网络图** |
+| --- | --- |
+| ![图 14：皮肤细胞通讯完整环形网络图（新版）](showcase/bioinformatics/fig-14.png) | ![图 12：皮肤细胞通讯环形网络图](showcase/bioinformatics/fig-12.png) |
+| 皮损样本的 118 条非零推断连线，含 11 条自通讯；线宽对应总通讯权重，节点大小对应细胞数。 | 展示筛选后较强的细胞群间通讯；连线是模型推断。 |
+
+| **图 13：皮肤细胞通讯强度热图** | **图 09：脑空间细胞通讯网络比较** |
+| --- | --- |
+| ![图 13：皮肤细胞通讯强度热图](showcase/bioinformatics/fig-13.png) | ![图 09：脑空间细胞通讯网络比较](showcase/bioinformatics/fig-09.png) |
+| 比较细胞群之间的推断通讯强度。 | 比较作者保存结果与历史模型重算结果；两者在数值核对精度内一致。 |
+
+| **图 08：空间通讯网络重拟合差异** | **图 38：TNIK 条件模型 STRING 蛋白网络** |
+| --- | --- |
+| ![图 08：空间通讯网络重拟合差异](showcase/bioinformatics/fig-08.png) | ![图 38：TNIK 条件模型 STRING 蛋白网络](showcase/bioinformatics/fig-38.png) |
+| 比较重新拟合 SCT 后的通讯网络结果。 | 外部 STRING 关联及模块；TNIK 在所选网络中孤立。 |
+
+| **图 39：TNIK 事后补入基因的 STRING 网络** |  |
+| --- | --- |
+| ![图 39：TNIK 事后补入基因的 STRING 网络](showcase/bioinformatics/fig-39.png) |  |
+| 事后加入指定基因后的外部网络，不属于独立复现验证。 |  |
+
+</details>
+
+<details>
+
+<summary><strong>虚拟敲除与敏感性分析（5 张）</strong></summary>
+
+| **图 01：TNIK 虚拟敲除多面板图（视觉升级）** | **图 40：TNIK 虚拟敲除预测网络** |
+| --- | --- |
+| ![图 01：TNIK 虚拟敲除多面板图（视觉升级）](showcase/bioinformatics/fig-01.png) | ![图 40：TNIK 虚拟敲除预测网络](showcase/bioinformatics/fig-40.png) |
+| 外部蛋白网络、预测扰动排名和随机种子敏感性。 | 2000 基因条件模型，连线为模型权重，不证明真实调控。 |
+
+| **图 37：TNIK 不同随机种子的基因排名比较** | **图 36：TNIK 原文可见节点与模型结果对照** |
+| --- | --- |
+| ![图 37：TNIK 不同随机种子的基因排名比较](showcase/bioinformatics/fig-37.png) | ![图 36：TNIK 原文可见节点与模型结果对照](showcase/bioinformatics/fig-36.png) |
+| 相同数据和基因下改变随机种子，评估模型敏感性。 | 仅对人工辨认的原图可见节点进行对照，并非完整作者基因集。 |
+
+| **图 17：骨密度 IVW 留一敏感性图** |  |
+| --- | --- |
+| ![图 17：骨密度 IVW 留一敏感性图](showcase/bioinformatics/fig-17.png) |  |
+| 依次去除工具变量，查看估计变化。 |  |
+
+</details>
+
+<details>
+
+<summary><strong>孟德尔随机化与人群统计（4 张）</strong></summary>
+
+| **图 19：新生儿蛋白与 1 型糖尿病 Wald 森林图** | **图 16：骨密度遗传工具散点图** |
+| --- | --- |
+| ![图 19：新生儿蛋白与 1 型糖尿病 Wald 森林图](showcase/bioinformatics/fig-19.png) | ![图 16：骨密度遗传工具散点图](showcase/bioinformatics/fig-16.png) |
+| 利用作者提供的单 SNP 数据复算效应和区间。 | 按作者源数据重绘遗传工具效应及估计线。 |
+
+| **图 15：骨密度孟德尔随机化方法比较** | **图 18：BMI 与 2 型糖尿病遗传效应散点图** |
+| --- | --- |
+| ![图 15：骨密度孟德尔随机化方法比较](showcase/bioinformatics/fig-15.png) | ![图 18：BMI 与 2 型糖尿病遗传效应散点图](showcase/bioinformatics/fig-18.png) |
+| 比较本地重算的估计；原文 GSMR 未重跑。 | 按作者结果表重绘；未重新完成完整 MR 模型。 |
+
+</details>
 
 ## 浏览案例展厅
 

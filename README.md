@@ -46,6 +46,16 @@
 
 ![修能的抖音账号页面与作品展示](showcase/media/douyin-profile.png)
 
+## 工程热物理：稀薄气体传热论文复现
+
+![稳态 PINN 温度分布、训练损失与解析解对照](showcase/thermal-physics/steady-pinn.png)
+
+基于 Rhie 等发表于 *Applied Thermal Engineering* 的论文，使用作者公开代码开展稀薄气体传热正反问题的部分复现与独立核验。[论文 DOI](https://doi.org/10.1016/j.applthermaleng.2025.127104) · [作者代码](https://github.com/SHRhie/Rarefied_heat_transfer_PINN)
+
+- **已完成：** 作者公开稳态 PINN 类的本机重训，以及解析解、瞬态有限差分和部分反问题的条件性计算。上图为本机稳态训练结果；圆柱表面由一维温度映射生成。
+- **结果与边界：** 10,000 个评估点上，稳态预测与该类解析解最大温差约 0.00113 K；训练损失轨迹与原文不同。图件覆盖 16/17 仅表示至少有部分本机图形，不能视为全文数值复现率。
+- **尚待核验：** 论文原始逐点数据、部分工况、附录的其余 CPU 训练与 GPU 对照；瞬态早期和部分条件计算存在明显差异。该案例不能据此宣称全文复现达到 80%。
+
 ## 重点案例：AeroShock
 
 ![Mach 5.93 压力、密度和温度场动态预览](showcase/media/aeroshock-fields.gif)

@@ -46,6 +46,14 @@ Find **修能** on Douyin by searching the account ID **`zelintongxue`**. The sc
 
 ![Douyin account page and featured posts](showcase/media/douyin-profile.png)
 
+## Thermal physics: rarefied-gas heat-transfer reproduction
+
+![Steady PINN temperature profile, training loss and analytical comparison](showcase/thermal-physics/steady-pinn.png)
+
+This project-supplied case uses code published by Rhie and colleagues for a partial reproduction and checks of rarefied-gas heat transfer. [Paper DOI](https://doi.org/10.1016/j.applthermaleng.2025.127104) · [Author code](https://github.com/SHRhie/Rarefied_heat_transfer_PINN)
+
+The cylinder surface maps a one-dimensional temperature profile; the training-loss trajectory differs from the paper. The reported 16/17 is the count of figures with at least a partial local figure or panel, not a numerical reproduction rate for the paper. Original pointwise outputs, some conditions and independent validation remain to be checked.
+
 ## Featured Case: AeroShock
 
 ![Animated Mach 5.93 pressure, density and temperature fields](showcase/media/aeroshock-fields.gif)

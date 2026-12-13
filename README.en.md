@@ -19,7 +19,7 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 
 ## Contents
 
-- [Quick Start and installation](#quick-start)
+- [Core capabilities](#core-capabilities) · [Quick Start and installation](#quick-start)
 - [Bilibili videos](#video-demonstrations-on-bilibili) · [Douyin account](#douyin-account)
 - [Molecular dynamics demos](#molecular-dynamics-six-simulation-demos)
 - [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
@@ -27,6 +27,25 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 - [Disciplines and software](#disciplines-and-software)
 - [Bioinformatics figure gallery](#bioinformatics-figure-gallery) · [Explore the showcase](#explore-the-showcase) · [All fields and examples](#all-fields-and-examples)
 - [Videos and contact](#videos-and-contact) · [License and attribution](#license-and-attribution) · [中文说明](README.md)
+
+## Core capabilities
+
+Start from the task at hand, supplying your research question, available materials and constraints. Outputs depend on the inputs and tools available to the client.
+
+| Task | How Research Mentor can assist | Possible outputs |
+| --- | --- | --- |
+| **Study design** | Review the question, feasibility, evidence, data, methods and constraints. | Design diagnosis, risks and next checks. |
+| **Literature and evidence** | Break down methods and limitations and check claims against supplied sources; searching depends on available tools. | Literature notes, evidence gaps and sources to verify. |
+| **Research direction** | Compare candidate contributions with existing work, baselines and practical constraints. | Candidate contributions, comparisons and risks; novelty is not guaranteed. |
+| **Paper and code reproduction** | Inventory data, code, environment and parameters; document redraws, reruns and differences. | Reproduction plan, run records, comparisons and open items. |
+| **Engineering and theory** | Organize geometry, boundaries, material properties and solver checks; review assumptions and validation plans. | Modeling plan, parameters, script suggestions and checks; execution requires external solvers. |
+| **Experiments and analysis** | Review data structure, variables, methods, anomalies and missing values. | Data dictionary, analysis scripts or check records for researcher review. |
+| **Scientific figures** | Plan statistical, engineering and multipanel figures using supplied data; organize reproducible outputs. | Figure plan, plotting scripts or figure package; native Visio editing requires appropriate access. |
+| **Manuscript review** | Review argument, structure, figure consistency and evidence; revise using supplied materials. | Issues, revision suggestions or a revised draft. |
+| **Submission and responses** | Review journal fit and available requirements; organize point-by-point responses to actual reviewer comments. | Journal comparison, preflight checklist and response draft; acceptance is not guaranteed. |
+| **Long documents and planning** | Organize thesis chapters, project outputs and research milestones. | Chapter outline, materials list and next steps. |
+
+**Scope:** The repository contains skill instructions, references and selected scripts; it does not bundle literature databases, commercial tools or simulation solvers. Actual execution depends on the client's permissions, licenses and inputs. Researchers remain responsible for checking sources, data, code and conclusions. See the [skill instructions](research-mentor/SKILL.md) and [disciplines and software](#disciplines-and-software).
 
 ## Quick Start
 

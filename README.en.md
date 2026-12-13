@@ -12,6 +12,11 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 
 ▶ **[Watch our research demonstrations on Bilibili](https://space.bilibili.com/3707045870045338/upload/video)** — visit our video channel for Chinese-language demonstrations and research walkthroughs.
 
+
+| RESEARCH DESIGN | COMPUTATION | EVIDENCE | COMMUNICATION |
+| --- | --- | --- | --- |
+| Frame questions, assumptions and feasibility. | Organize models, simulations and reproduction workflows. | Track sources, checks and unresolved limitations. | Prepare figures, manuscripts and reviewer responses. |
+
 ## Contents
 
 - [Quick Start and installation](#quick-start)
@@ -35,17 +40,24 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 
    Expected output: a study-design diagnosis, evidence gaps and next checks. This is a prompt to try, not a recorded benchmark; output depends on the model, inputs, tools and researcher review. See the [AeroShock case](#featured-case-aeroshock) for an existing recorded project workflow.
 
-## Video demonstrations on Bilibili
+## Featured Case: AeroShock
 
-[![Bilibili channel screenshot showing three research demonstration video covers](showcase/media/bilibili-video-showcase.png)](https://space.bilibili.com/3707045870045338/upload/video)
+![Animated Mach 5.93 pressure, density and temperature fields](showcase/media/aeroshock-fields.gif)
 
-Explore videos on research workflows, material-informatics assignments and graduate research. This image is a screenshot of the video listing; click it to open the channel and choose a video. Videos are in Chinese.
+- **Research task:** Examine Mach 5.93 flow around a nominal geometry and compare selected flow and pressure observations with the NASA-TM-84489 figure plates.
+- **Project workflow:** The project reports a 3D numerical run, readback and figure-plate comparison. The supplied record does not identify which steps were performed by Research Mentor or by a person, so it does not establish a specific skill contribution. OpenFOAM performed the numerical solving; the source video identifies ParaView for field extraction and visualization. The skill itself does not solve the flow.
+- **Outputs:** Inspect the [project report](showcase/aerospace/report.pdf), including comparison figures, numerical checks and status tables, and the [original field video](showcase/media/aeroshock-fields.mp4). The report mentions archived run files and logs, but those files are not separately included here.
+- **Validation status:** The report describes three mesh levels and a half-CFL continuation and a conditional comparison with digitized NASA plates. Reference pressure, measurement identity and point-level experimental data remain unresolved; quantitative NASA validation is **REVIEW_REQUIRED**, and asymptotic convergence and independent experiment remain to be established.
 
-## Douyin account
+The report distinguishes the Mach 5.93 case from the separate Mach 4 return-capsule case. A simulation or visual resemblance alone does not establish physical validation. See the [wake recording](showcase/media/aeroshock-wake.mp4) and [animated preview](showcase/media/aeroshock-wake.gif) in the showcase.
 
-Find **修能** on Douyin by searching the account ID **`zelintongxue`**. The screenshot shows the account and its work; displayed counts and posts may change.
+## Thermal physics: rarefied-gas heat-transfer reproduction
 
-![Douyin account page and featured posts](showcase/media/douyin-profile.png)
+![Steady PINN temperature profile, training loss and analytical comparison](showcase/thermal-physics/steady-pinn.png)
+
+This project-supplied case uses code published by Rhie and colleagues for a partial reproduction and checks of rarefied-gas heat transfer. [Paper DOI](https://doi.org/10.1016/j.applthermaleng.2025.127104) · [Author code](https://github.com/SHRhie/Rarefied_heat_transfer_PINN)
+
+The cylinder surface maps a one-dimensional temperature profile; the training-loss trajectory differs from the paper. The reported 16/17 is the count of figures with at least a partial local figure or panel, not a numerical reproduction rate for the paper. Original pointwise outputs, some conditions and independent validation remain to be checked.
 
 ## Molecular dynamics: six simulation demos
 
@@ -68,24 +80,9 @@ Project-supplied animations are rendered from locally computed trajectories; GIF
 
 Some simulations are literature-guided conditional models, not full figure-by-figure reproductions. Each production condition uses one trajectory; independent-trajectory confidence intervals are not available. Colors and lighting are visualization choices. Raw trajectories and complete projects are not included here.
 
-## Thermal physics: rarefied-gas heat-transfer reproduction
+## Bioinformatics figure gallery
 
-![Steady PINN temperature profile, training loss and analytical comparison](showcase/thermal-physics/steady-pinn.png)
-
-This project-supplied case uses code published by Rhie and colleagues for a partial reproduction and checks of rarefied-gas heat transfer. [Paper DOI](https://doi.org/10.1016/j.applthermaleng.2025.127104) · [Author code](https://github.com/SHRhie/Rarefied_heat_transfer_PINN)
-
-The cylinder surface maps a one-dimensional temperature profile; the training-loss trajectory differs from the paper. The reported 16/17 is the count of figures with at least a partial local figure or panel, not a numerical reproduction rate for the paper. Original pointwise outputs, some conditions and independent validation remain to be checked.
-
-## Featured Case: AeroShock
-
-![Animated Mach 5.93 pressure, density and temperature fields](showcase/media/aeroshock-fields.gif)
-
-- **Research task:** Examine Mach 5.93 flow around a nominal geometry and compare selected flow and pressure observations with the NASA-TM-84489 figure plates.
-- **Project workflow:** The project reports a 3D numerical run, readback and figure-plate comparison. The supplied record does not identify which steps were performed by Research Mentor or by a person, so it does not establish a specific skill contribution. OpenFOAM performed the numerical solving; the source video identifies ParaView for field extraction and visualization. The skill itself does not solve the flow.
-- **Outputs:** Inspect the [project report](showcase/aerospace/report.pdf), including comparison figures, numerical checks and status tables, and the [original field video](showcase/media/aeroshock-fields.mp4). The report mentions archived run files and logs, but those files are not separately included here.
-- **Validation status:** The report describes three mesh levels and a half-CFL continuation and a conditional comparison with digitized NASA plates. Reference pressure, measurement identity and point-level experimental data remain unresolved; quantitative NASA validation is **REVIEW_REQUIRED**, and asymptotic convergence and independent experiment remain to be established.
-
-The report distinguishes the Mach 5.93 case from the separate Mach 4 return-capsule case. A simulation or visual resemblance alone does not establish physical validation. See the [wake recording](showcase/media/aeroshock-wake.mp4) and [animated preview](showcase/media/aeroshock-wake.gif) in the showcase.
+Explore [30 project-supplied figures](showcase/bioinformatics/) covering bulk RNA, single-cell and spatial transcriptomics, cell communication, virtual perturbation, and Mendelian randomization. The [Chinese homepage](README.md#生信图件与论文复现) displays the figures directly. These include redraws, conditional recalculations and exploratory analyses—not independently validated full reproductions or Nature-endorsed figures. The remaining NHANES and SEQUOIA figures await permission review for public display.
 
 ## Example Outputs
 
@@ -108,34 +105,6 @@ The report distinguishes the Mach 5.93 case from the separate Mach 4 return-caps
 | Full workflow | A separate full-version scope and evidence of additional capabilities are **awaiting maintainer confirmation**. No unverified full-version capabilities are claimed here. |
 
 The optional geology route refers to a separate skill not included in this repository. Figure scaffold commands are relative to the skill directory. Researchers must check source attribution, calculations, permissions and conclusions, and label synthetic data. Results depend on the host model, inputs, available tools and human review.
-
-## Disciplines and software
-
-Research Mentor provides workflow instructions; it **does not bundle these applications or act as a standalone solver**. It can help organize models and data, prepare or review scripts, plan simulations, interpret outputs and document checks. Execution depends on the client having the necessary software, command-line access, interfaces or desktop environment, as well as compatible versions, licenses and hardware. A tool mentioned in a case is not a claim of universal compatibility or automatic control.
-
-| Discipline and task | Software to consider and its role | Case evidence and scope |
-| --- | --- | --- |
-| Aerospace and compressible flow | **OpenFOAM** for flow solving; **ParaView** for field visualization; **Python** for analysis; **ExactPack** for analytical benchmarks. | The [aerospace report](showcase/aerospace/report.pdf) records an OpenFOAM v2512 run and ParaView post-processing; quantitative NASA comparison remains under review. The reported ANSYS license check failed, so it is not evidence of a completed ANSYS simulation. |
-| Fluid mechanics and droplets | **Basilisk** for fluid simulation; **MATLAB / Python** for model calculations, comparison and plotting. | See the [droplet report](showcase/fluid-mechanics/report.pdf) for model comparisons and scope. Running a case requires its own environment and inputs. |
-| Mechanical and computational mechanics | **Python** for vibration data, machine learning and plots; appropriate solvers and post-processors as needed. | The [bearing diagnosis report](showcase/mechanical/report.pdf) is a partial reproduction with split and completion limitations; it does not establish a mechanical dynamics model. |
-| Control engineering | **MATLAB / Simulink** for control and dynamic-system modeling; **Python** for numerical work; **Visio** for block diagrams. | The [control package](showcase/control/reference-guided-package.zip) contains reference-guided reconstruction and audit artifacts. MATLAB / Simulink are common options here, not a claim that this case used them. |
-| Electrical and energy systems | **MATLAB / Simulink** for microgrid and power-electronics models; **Visio** for topology; **Python** for results. | The [electrical engineering report](showcase/electrical-engineering/report.pdf) documents a conditional microgrid simulation; consult it for versions and assumptions. |
-| Integrated circuits and EDA | **ngspice** for circuit simulation; **Python** for parameter and result comparisons; **Visio** for topology redraws. | The [integrated-circuits report](showcase/integrated-circuits/report.pdf) documents conditional simulations and figure comparisons; parameters and results differ from the paper. |
-| Electronics and neuromorphic computing | **LTspice** for circuits; **Python** for data, waveform comparison and plotting. | The [electronics report](showcase/electronics/report.pdf) describes circuit reruns and conditional models; assumptions remain and independent device testing is pending. |
-| Communications and surveying | **Python** for trajectories, data and plots; **Visio** for system diagrams; GIS tools when spatial data require them. | The [communications report](showcase/communications/report.pdf) and [surveying package](showcase/surveying/comparison-package.zip) provide comparisons; Python and GIS are options, not evidence that every interface was tested. |
-| Computer science and AI | **Python** for training, analysis and evaluation; choose a deep-learning framework according to the source code and environment. | The [SparseTSF report](showcase/computer-science/report.pdf) documents time-series comparisons; check the actual framework, hardware and environment. |
-| Remote sensing and environment | **ArcGIS Pro** for spatial processing and mapping; **Python** for metrics and data analysis. | The [urban cooling report](showcase/remote-sensing/report.pdf) uses author-preprocessed data; it does not rerun the entire raw-imagery acquisition and preprocessing workflow. |
-| Biomedical engineering | **Python** for mass-spectrometry data and plots; **DIA-NN** for relevant mass-spectrometry extraction workflows. | The [OxoScan-MS report](showcase/biomedical-engineering/report.pdf) computes from public extracted matrices and exports; mention of DIA-NN does not establish an end-to-end rerun from raw acquisitions. |
-| Clinical and public-health research | **R / Python** for statistical analysis, modeling and plots, selected for the data and study protocol. | The [clinical report](showcase/clinical-medicine/report.pdf) is a conditional public-data analysis with data and modeling limits. These are common options, not validated clinical use. |
-| Finance and economics | **Stata / Python** for experimental data, statistical checks and figures. | The [finance report](showcase/finance/report.pdf) documents calculations from author-supplied data; see its stated coverage. |
-| Chemistry and materials | **Python / R** for public data, numerical modeling and statistical plots; choose laboratory tools for the actual experiment. | The [chemistry report](showcase/chemistry/report.pdf) compares calculations based on public data and code, without repeating the wet-lab experiment. These are general options. |
-| Manuscripts and figures | **Word / LaTeX** for manuscripts and layout; **Python** for data figures; **Visio** for editable engineering diagrams. | The [skill instructions](research-mentor/SKILL.md) describe revision, figure and Visio workflows; the [Visio example](showcase/visio/editable-diagrams.vsdx) is a native file. Editing and export require suitable software or interfaces. |
-
-For a specific task, provide the discipline, research objective, operating system, software and version, available license, inputs and expected outputs. Commercial software, GPU workloads and restricted datasets also require appropriate access. Producing a figure or running a script does not by itself validate a scientific conclusion.
-
-## Bioinformatics figure gallery
-
-Explore [30 project-supplied figures](showcase/bioinformatics/) covering bulk RNA, single-cell and spatial transcriptomics, cell communication, virtual perturbation, and Mendelian randomization. The [Chinese homepage](README.md#生信图件与论文复现) displays the figures directly. These include redraws, conditional recalculations and exploratory analyses—not independently validated full reproductions or Nature-endorsed figures. The remaining NHANES and SEQUOIA figures await permission review for public display.
 
 ## Explore the Showcase
 
@@ -210,6 +179,42 @@ These covers are project-supplied presentation materials, not independent benchm
 
 Examples include redraws, partial reproductions and conditional simulations; see each source for its methods and limits. Reports are mainly in Chinese.
 
+
+## Disciplines and software
+
+Research Mentor provides workflow instructions; it **does not bundle these applications or act as a standalone solver**. It can help organize models and data, prepare or review scripts, plan simulations, interpret outputs and document checks. Execution depends on the client having the necessary software, command-line access, interfaces or desktop environment, as well as compatible versions, licenses and hardware. A tool mentioned in a case is not a claim of universal compatibility or automatic control.
+
+| Discipline and task | Software to consider and its role | Case evidence and scope |
+| --- | --- | --- |
+| Aerospace and compressible flow | **OpenFOAM** for flow solving; **ParaView** for field visualization; **Python** for analysis; **ExactPack** for analytical benchmarks. | The [aerospace report](showcase/aerospace/report.pdf) records an OpenFOAM v2512 run and ParaView post-processing; quantitative NASA comparison remains under review. The reported ANSYS license check failed, so it is not evidence of a completed ANSYS simulation. |
+| Fluid mechanics and droplets | **Basilisk** for fluid simulation; **MATLAB / Python** for model calculations, comparison and plotting. | See the [droplet report](showcase/fluid-mechanics/report.pdf) for model comparisons and scope. Running a case requires its own environment and inputs. |
+| Mechanical and computational mechanics | **Python** for vibration data, machine learning and plots; appropriate solvers and post-processors as needed. | The [bearing diagnosis report](showcase/mechanical/report.pdf) is a partial reproduction with split and completion limitations; it does not establish a mechanical dynamics model. |
+| Control engineering | **MATLAB / Simulink** for control and dynamic-system modeling; **Python** for numerical work; **Visio** for block diagrams. | The [control package](showcase/control/reference-guided-package.zip) contains reference-guided reconstruction and audit artifacts. MATLAB / Simulink are common options here, not a claim that this case used them. |
+| Electrical and energy systems | **MATLAB / Simulink** for microgrid and power-electronics models; **Visio** for topology; **Python** for results. | The [electrical engineering report](showcase/electrical-engineering/report.pdf) documents a conditional microgrid simulation; consult it for versions and assumptions. |
+| Integrated circuits and EDA | **ngspice** for circuit simulation; **Python** for parameter and result comparisons; **Visio** for topology redraws. | The [integrated-circuits report](showcase/integrated-circuits/report.pdf) documents conditional simulations and figure comparisons; parameters and results differ from the paper. |
+| Electronics and neuromorphic computing | **LTspice** for circuits; **Python** for data, waveform comparison and plotting. | The [electronics report](showcase/electronics/report.pdf) describes circuit reruns and conditional models; assumptions remain and independent device testing is pending. |
+| Communications and surveying | **Python** for trajectories, data and plots; **Visio** for system diagrams; GIS tools when spatial data require them. | The [communications report](showcase/communications/report.pdf) and [surveying package](showcase/surveying/comparison-package.zip) provide comparisons; Python and GIS are options, not evidence that every interface was tested. |
+| Computer science and AI | **Python** for training, analysis and evaluation; choose a deep-learning framework according to the source code and environment. | The [SparseTSF report](showcase/computer-science/report.pdf) documents time-series comparisons; check the actual framework, hardware and environment. |
+| Remote sensing and environment | **ArcGIS Pro** for spatial processing and mapping; **Python** for metrics and data analysis. | The [urban cooling report](showcase/remote-sensing/report.pdf) uses author-preprocessed data; it does not rerun the entire raw-imagery acquisition and preprocessing workflow. |
+| Biomedical engineering | **Python** for mass-spectrometry data and plots; **DIA-NN** for relevant mass-spectrometry extraction workflows. | The [OxoScan-MS report](showcase/biomedical-engineering/report.pdf) computes from public extracted matrices and exports; mention of DIA-NN does not establish an end-to-end rerun from raw acquisitions. |
+| Clinical and public-health research | **R / Python** for statistical analysis, modeling and plots, selected for the data and study protocol. | The [clinical report](showcase/clinical-medicine/report.pdf) is a conditional public-data analysis with data and modeling limits. These are common options, not validated clinical use. |
+| Finance and economics | **Stata / Python** for experimental data, statistical checks and figures. | The [finance report](showcase/finance/report.pdf) documents calculations from author-supplied data; see its stated coverage. |
+| Chemistry and materials | **Python / R** for public data, numerical modeling and statistical plots; choose laboratory tools for the actual experiment. | The [chemistry report](showcase/chemistry/report.pdf) compares calculations based on public data and code, without repeating the wet-lab experiment. These are general options. |
+| Manuscripts and figures | **Word / LaTeX** for manuscripts and layout; **Python** for data figures; **Visio** for editable engineering diagrams. | The [skill instructions](research-mentor/SKILL.md) describe revision, figure and Visio workflows; the [Visio example](showcase/visio/editable-diagrams.vsdx) is a native file. Editing and export require suitable software or interfaces. |
+
+For a specific task, provide the discipline, research objective, operating system, software and version, available license, inputs and expected outputs. Commercial software, GPU workloads and restricted datasets also require appropriate access. Producing a figure or running a script does not by itself validate a scientific conclusion.
+
+## Video demonstrations on Bilibili
+
+[![Bilibili channel screenshot showing three research demonstration video covers](showcase/media/bilibili-video-showcase.png)](https://space.bilibili.com/3707045870045338/upload/video)
+
+Explore videos on research workflows, material-informatics assignments and graduate research. This image is a screenshot of the video listing; click it to open the channel and choose a video. Videos are in Chinese.
+
+## Douyin account
+
+Find **修能** on Douyin by searching the account ID **`zelintongxue`**. The screenshot shows the account and its work; displayed counts and posts may change.
+
+![Douyin account page and featured posts](showcase/media/douyin-profile.png)
 
 ## Videos and contact
 

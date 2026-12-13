@@ -16,6 +16,7 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 
 - [Quick Start and installation](#quick-start)
 - [Bilibili videos](#video-demonstrations-on-bilibili) · [Douyin account](#douyin-account)
+- [Molecular dynamics demos](#molecular-dynamics-six-simulation-demos)
 - [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
 - [Public Preview and full workflow](#public-preview-and-full-workflow)
 - [Disciplines and software](#disciplines-and-software)
@@ -45,6 +46,27 @@ Explore videos on research workflows, material-informatics assignments and gradu
 Find **修能** on Douyin by searching the account ID **`zelintongxue`**. The screenshot shows the account and its work; displayed counts and posts may change.
 
 ![Douyin account page and featured posts](showcase/media/douyin-profile.png)
+
+## Molecular dynamics: six simulation demos
+
+Project-supplied animations are rendered from locally computed trajectories; GIFs and videos are transcoded previews.
+
+| Copper indentation · 81,920 atoms | Gas–liquid separation · 1,048,576 particles |
+| --- | --- |
+| ![Copper indentation](showcase/molecular-dynamics/01_Cu.gif) | ![Gas-liquid separation](showcase/molecular-dynamics/02_LJ.gif) |
+| [Video](showcase/molecular-dynamics/01_Cu.mp4) | [Video](showcase/molecular-dynamics/02_LJ.mp4) |
+
+| Liquid water · 172,992 atoms | Graphene fracture · 27,636 atoms |
+| --- | --- |
+| ![Liquid water](showcase/molecular-dynamics/03_Water.gif) | ![Graphene fracture](showcase/molecular-dynamics/04_Graphene.gif) |
+| [Video](showcase/molecular-dynamics/03_Water.mp4) | [Video](showcase/molecular-dynamics/04_Graphene.mp4) |
+
+| Gold nanoparticle heating · 92,055 atoms | Droplet collision · 1,423,906 particles |
+| --- | --- |
+| ![Gold nanoparticle heating](showcase/molecular-dynamics/05_Au.gif) | ![Droplet collision](showcase/molecular-dynamics/06_Drops.gif) |
+| [Video](showcase/molecular-dynamics/05_Au.mp4) | [Video](showcase/molecular-dynamics/06_Drops.mp4) |
+
+Some simulations are literature-guided conditional models, not full figure-by-figure reproductions. Each production condition uses one trajectory; independent-trajectory confidence intervals are not available. Colors and lighting are visualization choices. Raw trajectories and complete projects are not included here.
 
 ## Thermal physics: rarefied-gas heat-transfer reproduction
 

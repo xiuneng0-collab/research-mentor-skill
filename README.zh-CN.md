@@ -16,6 +16,7 @@
 
 - [快速开始与安装](#快速开始)
 - [B 站视频演示](#b-站视频演示) · [抖音账号](#抖音账号)
+- [分子动力学：六组仿真](#分子动力学六组仿真演示)
 - [重点案例：AeroShock](#重点案例aeroshock) · [产物示例](#产物示例)
 - [公开预览版与完整工作流](#公开预览版与完整工作流)
 - [学科与软件](#学科与软件)
@@ -45,6 +46,27 @@
 **修能** · 抖音号：**`zelintongxue`**。可在抖音搜索该账号，查看科研 Skill 相关内容。下图为账号页面截图，作品及显示数据以抖音实时页面为准。
 
 ![修能的抖音账号页面与作品展示](showcase/media/douyin-profile.png)
+
+## 分子动力学：六组仿真演示
+
+项目提供六组基于本机计算轨迹制作的动画，涉及纳米压痕、气液相分离、水分子运动、石墨烯裂纹扩展、金纳米颗粒升温和双液滴碰撞。网页预览与视频为转码版本。
+
+| 单晶铜 · 81,920 原子 | 气液相分离 · 1,048,576 粒子 |
+| --- | --- |
+| ![单晶铜纳米压痕](showcase/molecular-dynamics/01_Cu.gif) | ![气液相分离](showcase/molecular-dynamics/02_LJ.gif) |
+| [视频](showcase/molecular-dynamics/01_Cu.mp4) | [视频](showcase/molecular-dynamics/02_LJ.mp4) |
+
+| 液态水 · 172,992 原子 | 石墨烯 · 27,636 原子 |
+| --- | --- |
+| ![液态水分子运动](showcase/molecular-dynamics/03_Water.gif) | ![石墨烯裂纹扩展](showcase/molecular-dynamics/04_Graphene.gif) |
+| [视频](showcase/molecular-dynamics/03_Water.mp4) | [视频](showcase/molecular-dynamics/04_Graphene.mp4) |
+
+| 金纳米颗粒 · 92,055 原子 | 双液滴 · 1,423,906 粒子 |
+| --- | --- |
+| ![金纳米颗粒升温](showcase/molecular-dynamics/05_Au.gif) | ![双液滴碰撞](showcase/molecular-dynamics/06_Drops.gif) |
+| [视频](showcase/molecular-dynamics/05_Au.mp4) | [视频](showcase/molecular-dynamics/06_Drops.mp4) |
+
+部分为文献引导的条件模拟，不代表逐图复现论文的全部实验。每个生产工况使用一条轨迹，尚无独立轨迹间置信区间；动画的颜色和光照用于可视化。此处不包含原始轨迹和完整工程。
 
 ## 工程热物理：稀薄气体传热论文复现
 

@@ -1,5 +1,7 @@
 # Cross-disciplinary demonstrations / 跨学科演示
 
+**Runnable example.** [Audit ONERA M6 pressure predictions](../research-mentor/examples/onera-m6/) against wind-tunnel measurements with Python, then revise a Results sentence using the report.
+
 These materials illustrate different research and engineering workflows. They are project-supplied reports and demonstration packages, not independent benchmarks of the skill. The reports are mainly in Chinese and may compare published figures with locally generated results. Read each report for its methods, source attribution, assumptions, and limitations. A redraw, a rerun of author code, a conditional simulation, and an independent experimental validation are different kinds of evidence.
 
 以下材料用于展示不同研究与工程工作流，由项目提供，不能视为对 skill 的独立性能评测。报告以中文为主；请阅读原报告中的方法、来源、假设和局限。原图重绘、作者代码复跑、条件仿真和独立实验验证属于不同证据层级。

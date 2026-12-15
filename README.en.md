@@ -6,9 +6,9 @@
 
 Plan studies, check research evidence, document simulation and reproduction workflows, and turn results into figures and manuscript revisions.
 
-This repository is a **Public Preview** with selected workflows, scripts, and case studies. It is an agent skill, not a standalone solver. The core instructions and most references are in Chinese; English-language performance has not been systematically evaluated.
+This repository is a **Public Preview** with selected workflows, scripts, and case studies. It is an agent skill, not a standalone solver. The preview includes an English guide for study design, reproduction audits and evidence-based revisions. Most detailed references are in Chinese. English agent responses have yet to be evaluated systematically.
 
-[Quick Start](#quick-start) · [Featured Case](#featured-case-aeroshock) · [Example Outputs](#example-outputs) · [Public Preview](#public-preview-and-full-workflow) · [Explore a Case](#explore-the-showcase) · [Project Website](https://xiuneng0-collab.github.io/research-mentor-skill/) · [Bilibili Videos](https://space.bilibili.com/3707045870045338/upload/video) · [中文说明](README.md)
+[Quick Start](#quick-start) · [Try the ONERA M6 Example](research-mentor/examples/onera-m6/) · [Featured Case](#featured-case-aeroshock) · [Example Outputs](#example-outputs) · [Public Preview](#public-preview-and-full-workflow) · [Explore a Case](#explore-the-showcase) · [Project Website](https://xiuneng0-collab.github.io/research-mentor-skill/) · [Bilibili Videos](https://space.bilibili.com/3707045870045338/upload/video) · [中文说明](README.md)
 
 ▶ **[Watch our research demonstrations on Bilibili](https://space.bilibili.com/3707045870045338/upload/video)** — visit our video channel for Chinese-language demonstrations and research walkthroughs.
 
@@ -19,7 +19,7 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 
 ## Contents
 
-- [Core capabilities](#core-capabilities) · [Quick Start and installation](#quick-start)
+- [Quick Start and installation](#quick-start) · [Try the ONERA M6 Example](research-mentor/examples/onera-m6/) · [Core capabilities](#core-capabilities)
 - [Bilibili videos](#video-demonstrations-on-bilibili) · [Douyin account](#douyin-account)
 - [Molecular dynamics demos](#molecular-dynamics-six-simulation-demos)
 - [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
@@ -27,6 +27,22 @@ This repository is a **Public Preview** with selected workflows, scripts, and ca
 - [Disciplines and software](#disciplines-and-software)
 - [Bioinformatics figure gallery](#bioinformatics-figure-gallery) · [Explore the showcase](#explore-the-showcase) · [All fields and examples](#all-fields-and-examples)
 - [Videos and contact](#videos-and-contact) · [License and attribution](#license-and-attribution) · [中文说明](README.md)
+
+## Quick Start
+
+**Try the ONERA M6 pressure audit.** Download and extract the [Public Preview ZIP](research-mentor-skill-preview.zip). From the directory containing `research-mentor/`, run with Python 3.10+:
+
+```sh
+python research-mentor/examples/onera-m6/verify.py --output report.json
+```
+
+This checks saved SU2 predictions against the published wind-tunnel table. Expect **270 of 271 paired measurements**, an overall **Cp RMSE of 0.15165**, and higher error near the wingtip. The run uses Python's standard library and fetches the measurement file from the NASA Glenn archive. [Example guide and expected results](research-mentor/examples/onera-m6/)
+
+**Use Research Mentor in your client.** Install the skill for [Codex or Claude Code](INSTALL.md), start a new session and provide the generated report:
+
+> Use Research Mentor to review my ONERA M6 pressure audit in `report.json`. Explain the overall error, the largest sectional discrepancy and the excluded point. Draft a Results sentence grounded in the evidence and suggest two follow-up checks.
+
+For a study design review, share your research question, proposed methods, available evidence and constraints, then ask for a design diagnosis, evidence gaps and three next checks. [English workflow guide](research-mentor/references/engineering-workflow.en.md)
 
 ## Core capabilities
 
@@ -46,18 +62,6 @@ Start from the task at hand, supplying your research question, available materia
 | **Long documents and planning** | Organize thesis chapters, project outputs and research milestones. | Chapter outline, materials list and next steps. |
 
 **Scope:** The repository contains skill instructions, references and selected scripts; it does not bundle literature databases, commercial tools or simulation solvers. Actual execution depends on the client's permissions, licenses and inputs. Researchers remain responsible for checking sources, data, code and conclusions. See the [skill instructions](research-mentor/SKILL.md) and [disciplines and software](#disciplines-and-software).
-
-## Quick Start
-
-1. Review the [skill instructions](research-mentor/SKILL.md) and scripts. Download this repository or the [Public Preview ZIP](research-mentor-skill-preview.zip).
-2. Copy the complete `research-mentor` directory, including `SKILL.md`, `references/` and `scripts/`, to your client's skills directory. Documented project-level locations are `.agents/skills/` for Codex and `.claude/skills/` for Claude Code. Start a new session; see the [OpenAI installation reference](https://developers.openai.com/api/reference/cli) and [Claude Code skills documentation](https://code.claude.com/docs/en/skills). These paths are guidance, not a claim that every client or workflow has been tested.
-3. Supply a real study plan and ask:
-
-   ```text
-   Use Research Mentor to review this study plan: [paste the research question, proposed methods, available evidence, and constraints]. Identify assumptions, feasibility risks, missing evidence, and three next validation steps. Distinguish confirmed facts from items that need checking; do not invent sources or results.
-   ```
-
-   Expected output: a study-design diagnosis, evidence gaps and next checks. This is a prompt to try, not a recorded benchmark; output depends on the model, inputs, tools and researcher review. See the [AeroShock case](#featured-case-aeroshock) for an existing recorded project workflow.
 
 ## Featured Case: AeroShock
 
@@ -127,7 +131,7 @@ The optional geology route refers to a separate skill not included in this repos
 
 ## Explore the Showcase
 
-**Evidence labels:** *Recorded workflow* links to an existing recording or report of a workflow; *Partial reproduction* means a comparison or rerun with stated limits; *Illustrative demo* is a project-supplied example, diagram or conditional model. None implies independent verification. There is currently no case labeled *Runnable example*: independent execution instructions and required inputs have not been established for these showcases.
+**Evidence labels:** *Recorded workflow* links to an existing recording or report of a workflow; *Partial reproduction* means a comparison or rerun with stated limits; *Illustrative demo* is a project-supplied example, diagram or conditional model. None implies independent verification. The [ONERA M6 pressure audit](research-mentor/examples/onera-m6/) is a *Runnable example* for recomputing statistics from saved predictions and published measurements.
 
 [Watch the AeroShock wake video](showcase/media/aeroshock-wake.mp4) · [View its animated preview](showcase/media/aeroshock-wake.gif) · [Full showcase index](showcase/)
 

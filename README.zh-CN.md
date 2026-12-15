@@ -6,9 +6,9 @@
 
 支持研究设计、证据核查、仿真与论文复现过程记录，以及科研图表和论文修改。
 
-本仓库是 **Public Preview（公开预览版）**，包含部分工作流、脚本和案例。它是一项 agent skill，本身不是独立求解器。核心指令和大部分参考资料为中文；英文任务表现尚未系统评估。
+本仓库是 **Public Preview（公开预览版）**，包含部分工作流、脚本和案例。它是一项 agent skill，本身不是独立求解器。大部分详细参考资料为中文，另提供英文工作流和可运行示例。英文代理表现尚未系统评估。
 
-[快速开始](#快速开始) · [重点案例](#重点案例aeroshock) · [产物示例](#产物示例) · [公开预览版](#公开预览版与完整工作流) · [浏览案例](#浏览案例展厅) · [项目官网](https://xiuneng0-collab.github.io/research-mentor-skill/) · [B 站视频](https://space.bilibili.com/3707045870045338/upload/video) · [English](README.en.md)
+[快速开始](#快速开始) · [运行 ONERA M6 示例](research-mentor/examples/onera-m6/) · [重点案例](#重点案例aeroshock) · [产物示例](#产物示例) · [公开预览版](#公开预览版与完整工作流) · [浏览案例](#浏览案例展厅) · [项目官网](https://xiuneng0-collab.github.io/research-mentor-skill/) · [B 站视频](https://space.bilibili.com/3707045870045338/upload/video) · [English](README.en.md)
 
 ▶ **[观看我们的 B 站科研演示视频](https://space.bilibili.com/3707045870045338/upload/video)** — 点击进入视频主页，查看科研助手演示和研究流程讲解。
 
@@ -28,6 +28,22 @@
 - [生信图件与论文复现](#生信图件与论文复现) · [浏览案例展厅](#浏览案例展厅) · [全部学科与案例](#全部学科与案例)
 - [视频与联系方式](#视频与联系方式) · [许可与来源](#许可与来源) · [English](README.en.md)
 
+## 快速开始
+
+**先跑一个工程案例。** 解压[公开预览版 ZIP](research-mentor-skill-preview.zip)，在包含 `research-mentor/` 的目录运行下列命令，需 Python 3.10+。
+
+```sh
+python research-mentor/examples/onera-m6/verify.py --output report.json
+```
+
+脚本读取已保存的 SU2 预测，并从 NASA Glenn 档案下载风洞测压表。预期匹配 **270/271 个测点**，压力系数总体 RMSE 为 **0.15165**。它会另列翼尖误差和未配对点。 [案例说明和离线用法](research-mentor/examples/onera-m6/)
+
+**在客户端使用科研导师。** 按[安装指南](INSTALL.md)把 Skill 安装到 Codex 或 Claude Code，在项目中开新会话，提供 `report.json` 路径。
+
+> 使用科研导师核对这份 ONERA M6 报告。解释总体误差、偏差最大的截面和未配对点，写一句可放入论文结果段的表述，并给出两条后续验证建议。
+
+如果要审查研究设计，直接给出研究问题、拟用方法、已有证据和约束，请 Skill 输出可行性诊断、证据缺口和三个下一步核查事项。
+
 ## 核心功能
 
 科研导师围绕研究者当前的任务组织工作。提供研究目标、已有材料和限制后，可以从下面任一环节开始；预期产物需要结合实际输入与工具核查。
@@ -46,18 +62,6 @@
 | **学位论文与科研规划** | 协助整理长文档结构、章节关系、论文与项目成果的对应关系，以及阶段任务。 | 章节规划、材料清单与下一步行动表。 |
 
 **使用边界：** 本项目提供的是 Skill 指令、参考资料和部分脚本，不内置文献数据库、商业软件或仿真求解器。客户端权限、软件许可证和输入资料决定实际可执行的操作；研究者应核查来源、数据、代码和结论。部分参考模块面向具体任务，详见 [Skill 指令](research-mentor/SKILL.md)和[学科与软件](#学科与软件)。
-
-## 快速开始
-
-1. 阅读 [skill 指令](research-mentor/SKILL.md)与脚本，下载本仓库或[公开预览版 ZIP](research-mentor-skill-preview.zip)。
-2. 将完整的 `research-mentor` 文件夹复制到客户端的 skills 目录，保留 `SKILL.md`、`references/` 和 `scripts/`。项目级位置可参考 Codex 的 `.agents/skills/` 和 Claude Code 的 `.claude/skills/`；开启新会话，并查看 [Codex 安装参考](https://developers.openai.com/api/reference/cli)及 [Claude Code 文档](https://code.claude.com/docs/en/skills)。这些路径是使用指引，不代表所有客户端或工作流均已测试。
-3. 提供真实研究方案，尝试下面的提示词：
-
-   ```text
-   使用科研导师审查以下研究方案：[粘贴研究问题、拟用方法、已有证据和约束]。列出关键假设、可行性风险、证据缺口和三个下一步验证事项；区分已确认事实与待核查事项，不要编造来源或结果。
-   ```
-
-   预期得到研究设计诊断、证据缺口与后续核查清单。提示词不是已记录的性能评测；输出受模型、资料、可用工具和研究者审查影响。已有过程材料可先看 [AeroShock 案例](#重点案例aeroshock)。
 
 ## 重点案例：AeroShock
 
@@ -254,7 +258,7 @@
 
 ## 浏览案例展厅
 
-**证据类型：**“过程记录”链接已有视频或工作流报告；“部分复现”指有范围限制的对照或复跑；“展示案例”指项目提供的示意、图件或条件模型。它们均不代表独立验证。目前没有将案例标为“可独立运行示例”，因为所需输入和独立运行说明尚未确认。
+**证据类型：**“过程记录”链接已有视频或工作流报告；“部分复现”指有范围限制的对照或复跑；“展示案例”指项目提供的示意、图件或条件模型。它们均不代表独立验证。[ONERA M6 风洞测压核验](research-mentor/examples/onera-m6/)可独立运行，范围是使用已保存的预测与公开测点复算误差。
 
 [观看 AeroShock 尾流视频](showcase/media/aeroshock-wake.mp4) · [动图预览](showcase/media/aeroshock-wake.gif) · [完整案例索引](showcase/)
 

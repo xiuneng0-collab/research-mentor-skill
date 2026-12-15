@@ -1,12 +1,16 @@
 ---
 name: research-mentor
-description: Research mentoring for study design, evidence and originality review, manuscript revision, peer-review responses, and reproducible scientific figures. 支持科研选题、证据链审查、论文修改、审稿回复及可复现科研图表。
+description: Research mentoring for study design, evidence and originality review, engineering reproduction audits, manuscript revision, peer-review responses, and reproducible scientific figures. 支持科研选题、证据链审查、论文修改、审稿回复及可复现科研图表。
 license: MIT
 ---
 
 # 科研导师 skill
 
 把这项 skill 当作合并后的唯一入口：用于研究生科研陪跑、中文核心论文写作、大论文/标书等长文档处理、工程论文推理、投稿准备、文献训练和研究生成长支持。
+
+## English workflow
+
+For English-language study design, engineering reproduction audits or evidence-based manuscript revision, use the [English workflow guide](references/engineering-workflow.en.md). For ONERA M6 or a first runnable example, open the [pressure audit](examples/onera-m6/README.md). Separate the stored SU2 calculation from the comparison performed in this session.
 
 ## 核心原则
 

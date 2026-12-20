@@ -1,25 +1,22 @@
 # Research Mentor
 
+**Research Mentor — AI Research & Engineering Copilot**
+
+*From research questions to verified results.*
+
+An AI research system for scientific and engineering innovation, spanning theory, experimentation, validation, and scholarly communication.
+
+> Help newcomers learn professional research methods and experienced researchers reach new levels of productivity.
+
+This repository is a **Public Preview** with an installable agent skill, selected workflows, scripts, and cases. Start with study design, evidence checks, manuscript revision, or reproducible figures. Simulations and experiments depend on access to the relevant tools, environments, and research inputs. Most detailed references are in Chinese. An English guide and a runnable example are available. An evaluation of English-language agent responses is planned.
+
+[Quick Start](#quick-start) · [Try the ONERA M6 Example](research-mentor/examples/onera-m6/) · [Who it is for](#who-it-is-for) · [Core capabilities](#core-capabilities) · [Featured Case](#featured-case-aeroshock) · [Example Outputs](#example-outputs) · [Public Preview](#public-preview-and-full-workflow) · [Explore a Case](#explore-the-showcase) · [Project Website](https://xiuneng0-collab.github.io/research-mentor-skill/) · [Bilibili Videos](https://space.bilibili.com/3707045870045338/upload/video) · [中文说明](README.md)
+
 ![Research Mentor / 科研导师 — research workflow cover](showcase/media/research-mentor-cover-v3.png)
-
-**An AI research workflow for engineering and applied science.**
-
-Plan studies, check research evidence, document simulation and reproduction workflows, and turn results into figures and manuscript revisions.
-
-This repository is a **Public Preview** with selected workflows, scripts, and case studies. It is an agent skill, not a standalone solver. The preview includes an English guide for study design, reproduction audits and evidence-based revisions. Most detailed references are in Chinese. English agent responses have yet to be evaluated systematically.
-
-[Quick Start](#quick-start) · [Try the ONERA M6 Example](research-mentor/examples/onera-m6/) · [Featured Case](#featured-case-aeroshock) · [Example Outputs](#example-outputs) · [Public Preview](#public-preview-and-full-workflow) · [Explore a Case](#explore-the-showcase) · [Project Website](https://xiuneng0-collab.github.io/research-mentor-skill/) · [Bilibili Videos](https://space.bilibili.com/3707045870045338/upload/video) · [中文说明](README.md)
-
-▶ **[Watch our research demonstrations on Bilibili](https://space.bilibili.com/3707045870045338/upload/video)** — visit our video channel for Chinese-language demonstrations and research walkthroughs.
-
-
-| RESEARCH DESIGN | COMPUTATION | EVIDENCE | COMMUNICATION |
-| --- | --- | --- | --- |
-| Frame questions, assumptions and feasibility. | Organize models, simulations and reproduction workflows. | Track sources, checks and unresolved limitations. | Prepare figures, manuscripts and reviewer responses. |
 
 ## Contents
 
-- [Quick Start and installation](#quick-start) · [Try the ONERA M6 Example](research-mentor/examples/onera-m6/) · [Core capabilities](#core-capabilities)
+- [Quick Start and installation](#quick-start) · [Who it is for](#who-it-is-for) · [Core capabilities](#core-capabilities) · [Evaluation roadmap](#evaluation-roadmap)
 - [Bilibili videos](#video-demonstrations-on-bilibili) · [Douyin account](#douyin-account)
 - [Molecular dynamics demos](#molecular-dynamics-six-simulation-demos)
 - [Featured case: AeroShock](#featured-case-aeroshock) · [Example outputs](#example-outputs)
@@ -44,24 +41,31 @@ This checks saved SU2 predictions against the published wind-tunnel table. Expec
 
 For a study design review, share your research question, proposed methods, available evidence and constraints, then ask for a design diagnosis, evidence gaps and three next checks. [English workflow guide](research-mentor/references/engineering-workflow.en.md)
 
+## Who it is for
+
+| Audience | Research needs |
+| --- | --- |
+| Undergraduate and master's students | Learn research methods, reproduce papers, and complete a thesis. |
+| PhD students and postdocs | Tackle challenging problems, develop theory, and test new ideas. |
+| Faculty | Explore research directions, prepare grant proposals, and review papers. |
+| Research institute staff | Conduct cross-disciplinary research, build complex models, and validate results. |
+| Industry R&D engineers | Optimize algorithms, run engineering simulations, and solve technical problems. |
+| Working researchers | Save time, develop expertise, and translate research into practice. |
+| Labs and R&D teams | Manage research quality, share methods, and review deliverables independently. |
+
 ## Core capabilities
 
-Start from the task at hand, supplying your research question, available materials and constraints. Outputs depend on the inputs and tools available to the client.
+| Capability | How it supports research and engineering |
+| --- | --- |
+| **Research insight** | Use literature, engineering needs, and prior results to identify worthwhile questions and clarify data, methods, and resource constraints. |
+| **Innovation and problem solving** | Compare candidate approaches with baselines, design the smallest informative test, and revise hypotheses or research plans in light of adverse results. |
+| **Theoretical reasoning** | Develop mathematical models, clarify assumptions and proof obligations, inspect derivations, and look for counterexamples. |
+| **Engineering practice** | Support code implementation, simulation configuration, run documentation, paper reproduction, and experimental design. |
+| **Scholarly communication** | Turn documented evidence into papers, theses, grant proposals, technical reports, figures, and reviewer responses. |
+| **Independent verification** | Recompute key values, check sources and experimental conditions, quantify discrepancies, and document evidence for sign-off. |
+| **Reusable research knowledge** | Capture tested methods, configurations, and failure modes in scripts, templates, and cases that teams can build on. |
 
-| Task | How Research Mentor can assist | Possible outputs |
-| --- | --- | --- |
-| **Study design** | Review the question, feasibility, evidence, data, methods and constraints. | Design diagnosis, risks and next checks. |
-| **Literature and evidence** | Break down methods and limitations and check claims against supplied sources; searching depends on available tools. | Literature notes, evidence gaps and sources to verify. |
-| **Research direction** | Compare candidate contributions with existing work, baselines and practical constraints. | Candidate contributions, comparisons and risks; novelty is not guaranteed. |
-| **Paper and code reproduction** | Inventory data, code, environment and parameters; document redraws, reruns and differences. | Reproduction plan, run records, comparisons and open items. |
-| **Engineering and theory** | Organize geometry, boundaries, material properties and solver checks; review assumptions and validation plans. | Modeling plan, parameters, script suggestions and checks; execution requires external solvers. |
-| **Experiments and analysis** | Review data structure, variables, methods, anomalies and missing values. | Data dictionary, analysis scripts or check records for researcher review. |
-| **Scientific figures** | Plan statistical, engineering and multipanel figures using supplied data; organize reproducible outputs. | Figure plan, plotting scripts or figure package; native Visio editing requires appropriate access. |
-| **Manuscript review** | Review argument, structure, figure consistency and evidence; revise using supplied materials. | Issues, revision suggestions or a revised draft. |
-| **Submission and responses** | Review journal fit and available requirements; organize point-by-point responses to actual reviewer comments. | Journal comparison, preflight checklist and response draft; acceptance is not guaranteed. |
-| **Long documents and planning** | Organize thesis chapters, project outputs and research milestones. | Chapter outline, materials list and next steps. |
-
-**Scope:** The repository contains skill instructions, references and selected scripts; it does not bundle literature databases, commercial tools or simulation solvers. Actual execution depends on the client's permissions, licenses and inputs. Researchers remain responsible for checking sources, data, code and conclusions. See the [skill instructions](research-mentor/SKILL.md) and [disciplines and software](#disciplines-and-software).
+Choose the workflow that fits the task at hand. See the [skill instructions](research-mentor/SKILL.md), [disciplines and software](#disciplines-and-software), and [public preview scope](#public-preview-and-full-workflow) for available entry points, dependencies, and examples.
 
 ## Featured Case: AeroShock
 
@@ -128,6 +132,18 @@ Explore [30 project-supplied figures](showcase/bioinformatics/) covering bulk RN
 | Full workflow | A separate full-version scope and evidence of additional capabilities are **awaiting maintainer confirmation**. No unverified full-version capabilities are claimed here. |
 
 The optional geology route refers to a separate skill not included in this repository. Figure scaffold commands are relative to the skill directory. Researchers must check source attribution, calculations, permissions and conclusions, and label synthetic data. Results depend on the host model, inputs, available tools and human review.
+
+## Evaluation roadmap
+
+Planned evaluations will cover research newcomers, experienced researchers, faculty, and engineers. Tasks will reflect what each group needs to do, from reaching a first verifiable result to reviewing theoretical claims, assessing a study plan, or reproducing and checking an engineering result. Comparisons will match tasks, models, tools, and budgets where possible and report five dimensions.
+
+| Dimension | What to measure |
+| --- | --- |
+| **Barrier to entry** | Whether users can prepare inputs, run a workflow, and interpret a first verifiable result independently. |
+| **Research depth** | Whether the workflow identifies consequential assumptions and produces sound reasoning, methodological judgments, and counterexamples. |
+| **Innovation** | Whether users can formulate falsifiable proposals and design comparisons that distinguish competing explanations. |
+| **Engineering reliability** | Whether results can be rerun, traced to evidence, and assessed with documented failures and numerical discrepancies. |
+| **Time cost** | Elapsed time, human review, and tool resources needed to meet the same acceptance criteria. |
 
 ## Explore the Showcase
 

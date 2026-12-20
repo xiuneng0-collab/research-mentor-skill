@@ -43,29 +43,84 @@ For a study design review, share your research question, proposed methods, avail
 
 ## Who it is for
 
-| Audience | Research needs |
+### Research training and career development
+
+| Audience | Where to start |
 | --- | --- |
-| Undergraduate and master's students | Learn research methods, reproduce papers, and complete a thesis. |
-| PhD students and postdocs | Tackle challenging problems, develop theory, and test new ideas. |
-| Faculty | Explore research directions, prepare grant proposals, and review papers. |
-| Research institute staff | Conduct cross-disciplinary research, build complex models, and validate results. |
-| Industry R&D engineers | Optimize algorithms, run engineering simulations, and solve technical problems. |
-| Working researchers | Save time, develop expertise, and translate research into practice. |
-| Labs and R&D teams | Manage research quality, share methods, and review deliverables independently. |
+| Undergraduates and new researchers | Learn to read papers and check evidence, run a first reproduction, and plan a research project or capstone. |
+| Research master's students | Compare topics, find relevant baselines, reproduce results or figures, and organize experiments, a thesis, and a defense. |
+| Professional and part-time graduate students | Turn a workplace problem into measurable criteria and plan validation within data, time, and equipment constraints. |
+| PhD students | Develop testable contributions, strengthen theory, build baselines and ablations, and connect a series of results. |
+| Postdocs and early-career researchers | Compare research directions and costs, build a verification plan, and prepare papers, proposals, and collaborative deliverables. |
+| Researchers entering a new field and independent learners | Learn the terminology, methods, and tools through a representative paper or reproducible task. |
+
+### Universities, research institutes, and industry
+
+| Audience | Where to start |
+| --- | --- |
+| Faculty and research mentors | Explore research directions, shape the scientific question and approach for grants, and review student designs and manuscripts. |
+| Research institute staff | Break down interdisciplinary questions, connect models with experiments, and compare results across tools and reference datasets. |
+| Experimental researchers and lab specialists | Plan controls, repeats, and data records, then trace processing from raw observations to figures. |
+| Algorithm, ML, and data science researchers | Compare public baselines, check splits and training configurations, and design ablations, robustness tests, and error analysis. |
+| Simulation, controls, structural, and energy engineers | Document operating conditions and solver inputs, then check convergence, mesh sensitivity, and benchmark agreement. |
+| Electrical, electronics, embedded, and hardware engineers | Define models and test requirements for circuits, controllers, RTL, or interfaces, and organize waveforms, build records, and acceptance evidence. |
+| Clinical, biomedical, and public health researchers | Clarify questions, data sources, independent units, statistical analyses, and the scope of the evidence. |
+| Business, finance, social science, and applied researchers | Compare sampling, measurement, and modeling choices, and document robustness checks and reproducible analyses. |
+
+### Research teams, reviewers, and delivery
+
+| Audience | Where to start |
+| --- | --- |
+| Labs and interdisciplinary collaborators | Align inputs, output definitions, and reproduction targets so code, raw results, figures, and papers can be traced together. |
+| Principal investigators, R&D managers, and technical leads | Define technical milestones, document risks and deliverables, and coordinate review and handover. |
+| Manuscript reviewers and independent verification teams | Check claims against evidence, recompute key values, and identify comparability gaps and follow-up tests. |
+| Technology transfer and delivery teams | Document reusable configurations, verification coverage, and limitations so the next team can rerun and interpret the work. |
 
 ## Core capabilities
 
-| Capability | How it supports research and engineering |
-| --- | --- |
-| **Research insight** | Use literature, engineering needs, and prior results to identify worthwhile questions and clarify data, methods, and resource constraints. |
-| **Innovation and problem solving** | Compare candidate approaches with baselines, design the smallest informative test, and revise hypotheses or research plans in light of adverse results. |
-| **Theoretical reasoning** | Develop mathematical models, clarify assumptions and proof obligations, inspect derivations, and look for counterexamples. |
-| **Engineering practice** | Support code implementation, simulation configuration, run documentation, paper reproduction, and experimental design. |
-| **Scholarly communication** | Turn documented evidence into papers, theses, grant proposals, technical reports, figures, and reviewer responses. |
-| **Independent verification** | Recompute key values, check sources and experimental conditions, quantify discrepancies, and document evidence for sign-off. |
-| **Reusable research knowledge** | Capture tested methods, configurations, and failure modes in scripts, templates, and cases that teams can build on. |
+Start with the task you need to solve. These capabilities describe the broader workflow. The public preview ships selected tasks and examples. [Available workflows and validation scope](#public-preview-and-full-workflow)
 
-Choose the workflow that fits the task at hand. See the [skill instructions](research-mentor/SKILL.md), [disciplines and software](#disciplines-and-software), and [public preview scope](#public-preview-and-full-workflow) for available entry points, dependencies, and examples.
+### Research insight
+
+- **Question selection and feasibility**. Turn a broad idea into a testable question, define the evidence it needs, and choose the first tractable task within the available time, data, and compute.
+- **Literature and evidence review**. Compare related methods, baselines, datasets, and limitations in a source-linked literature table.
+- **Research direction**. Weigh a new project, a reproduction, a time-boxed trial, or a narrower scope, then identify the next check that could change the decision.
+
+### Innovation and problem solving
+
+- **Falsifiable proposals**. State the contribution, its closest precedent, the expected improvement, and what evidence would overturn it.
+- **Informative comparisons**. Plan baselines, ablations, robustness checks, and sensitivity analyses that distinguish explanations involving parameters, training budgets, or experimental conditions.
+- **Evidence-led iteration**. Use counterexamples, negative results, and failed operating conditions to revise hypotheses, gather evidence, or narrow claims.
+
+### Theoretical reasoning
+
+- **Mathematical modeling**. Define variables, constraints, units, indices, and assumptions so an engineering or scientific model can be checked.
+- **Proof review and counterexamples**. Examine assumptions, quantifiers, boundary cases, and intermediate steps, then identify remaining obligations and useful test cases.
+- **Theory-to-code alignment**. Check that equations, pseudocode, effective configuration, and output metrics describe the same model and assumptions.
+
+### Engineering practice
+
+- **Reproduction projects**. Identify target figures and metrics, inventory code, dependencies, data, and parameters, and retain run commands, logs, and outputs.
+- **Simulation and experimental design**. Document operating conditions, geometry, meshes, materials, boundary conditions, and solvers. Check runtime, convergence, and validation targets. Execution depends on access to the required equipment, software, and licenses.
+- **Discipline-specific work**. Select comparison protocols and tools for tasks in fluid mechanics, controls, electronics, materials, remote sensing, finance, and biomedicine. [Disciplines and software](#disciplines-and-software) · [Existing cases](#all-fields-and-examples)
+
+### Scholarly communication
+
+- **Papers and long-form documents**. Organize papers, theses, grant proposals, project reports, technical documentation, and defenses around traceable contributions and limitations.
+- **Scientific figures and editable outputs**. Prepare statistical plots, field visualizations, trajectories, and multipanel figures with real inputs, scripts, units, and sources.
+- **Review, submission, and revision**. Check claims against figures, review applicable venue rules, and answer actual reviewer comments with links to evidence and revision locations. [Example outputs](#example-outputs)
+
+### Independent verification
+
+- **Recompute key values**. Check samples, denominators, units, splits, and metrics, and test whether aggregate errors conceal large discrepancies in a subgroup or spatial region.
+- **Record the level of evidence**. Specify which outputs were redrawn or rerun, which results came from an independent implementation or benchmark, and which assumptions or conditions remain open.
+- **Prepare evidence for sign-off**. Link claims to sources, inputs, configurations, logs, and outputs, with discrepancies, failed runs, and unmatched observations documented. [Run the pointwise ONERA M6 audit](research-mentor/examples/onera-m6/)
+
+### Reusable research knowledge
+
+- **Reusable materials**. Capture tested procedures, configurations, scripts, figure templates, and failure modes in reusable cases.
+- **Versioned handover**. Record how data, code, results, and manuscripts correspond so collaborators can find decisions and rerun the work.
+- **Task-specific guidance**. Use the skill instructions to find the workflow for research design, scientific software, figures, or manuscript review. [Skill instructions](research-mentor/SKILL.md) · [Case gallery](#explore-the-showcase)
 
 ## Featured Case: AeroShock
 
